@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-02T05:59:37+00:00",
+    "capturedAt": "2026-12-03T10:27:50+00:00",
     "sellingPrice": "59.90",
     "reportedTotalCost": "36.34",
     "unitSpread": "23.56",
@@ -72,20 +72,67 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "59.90",
     "highestPrice": "59.90",
     "lowestCost": "36.34",
     "highestCost": "36.34",
     "averageSpread": "23.56",
     "firstObservedAt": "2026-12-02T05:59:37+00:00",
-    "lastObservedAt": "2026-12-02T05:59:37+00:00"
+    "lastObservedAt": "2026-12-03T10:27:50+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-02T05:59:37+00:00",
+      "sellingPrice": "59.90",
+      "reportedTotalCost": "36.34",
+      "unitSpread": "23.56",
+      "marginPct": 39.33,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "9.05"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.75"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.50"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "21.61"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.59"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.84"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2BbSWU4gOoebaNxQUExLCb/8ee91b6a187b3cf42c5f793f492ef16c/U-DCP-184-LIGBLU-12X20-25383_SET_OF_2_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3njw4oKc55uKu5GxAxpDQd/97608e9847e127404e0693154208f017/U-DCP-184-LIGBLU-12X20-25551_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/Ca08RrHzidhXNWXO8BlEP/4f3cb3963ade9d2f9441c65f9fc1cc96/U-DCP-184-LIGBLU-12X20-25556_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4cZNZgSqaavU9h5opqkkpO/0a0a68408dfc927654360f5e7c0ada0c/U-DCP-184-LIGBLU-12X20-25552_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-03T10:27:50+00:00",
       "sellingPrice": "59.90",
       "reportedTotalCost": "36.34",
       "unitSpread": "23.56",

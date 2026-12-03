@@ -29,7 +29,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-02T05:52:34+00:00",
+    "capturedAt": "2026-12-03T10:32:42+00:00",
     "sellingPrice": "69.90",
     "reportedTotalCost": "34.40",
     "unitSpread": "35.50",
@@ -80,20 +80,71 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "69.90",
     "highestPrice": "69.90",
     "lowestCost": "34.40",
     "highestCost": "34.40",
     "averageSpread": "35.50",
     "firstObservedAt": "2026-12-02T05:52:34+00:00",
-    "lastObservedAt": "2026-12-02T05:52:34+00:00"
+    "lastObservedAt": "2026-12-03T10:32:42+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-02T05:52:34+00:00",
+      "sellingPrice": "69.90",
+      "reportedTotalCost": "34.40",
+      "unitSpread": "35.50",
+      "marginPct": 50.79,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "6.93"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "6.86"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.42"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "15.09"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.49"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.61"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/G4Zw8VaTIAKpcT3uycqZk/bd44bedbdec7cac9771046d63a7e3106/W-DRS-69-NVY_1059.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/6BkGwkgfp3Sj089ODQn5Fe/37452cf320b03d347087172614f6b4e7/W-DRS-69-NVY_1076.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/7lFgsIoVvURRMw979Y2v9t/58ea033622235ee3725bcf380ecc71dd/W-DRS-69-NVY_1081.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5lwn2eOrrjQyqSDsbpRNX6/3ead6d182ad2e43242deb4de49611562/W-DRS-69-NVY_1089.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5SdjwGjUcEFL6stjCR52Xt/d6d30baa151ca655046ba65640418e94/W-DRS-69-NVY_1055.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4PEJsK8WHUE1qyckzD2WNi/4d386e02ca66bd0f184a7d794907fa24/image-2.jpg?w=1600&q=50&h=1600&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/54lh6gXH3Wj3h4GffEuXYk/62c0c1d181b9307e168527fe627513c9/image.jpg?w=1600&q=50&h=1600&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/1lo77GJ5urSowtKM7f9cw8/b99b8e839e138200ac9c6b07f132e6ea/image-1.jpg?w=1600&q=50&h=1600&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-03T10:32:42+00:00",
       "sellingPrice": "69.90",
       "reportedTotalCost": "34.40",
       "unitSpread": "35.50",

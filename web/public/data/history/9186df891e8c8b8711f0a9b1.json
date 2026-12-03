@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-11-30T21:47:26+00:00",
+    "capturedAt": "2026-12-03T10:36:53+00:00",
     "sellingPrice": "19.90",
     "reportedTotalCost": "12.45",
     "unitSpread": "7.45",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "19.90",
     "highestPrice": "19.90",
     "lowestCost": "12.45",
     "highestCost": "12.45",
     "averageSpread": "7.45",
     "firstObservedAt": "2026-11-30T21:47:26+00:00",
-    "lastObservedAt": "2026-11-30T21:47:26+00:00"
+    "lastObservedAt": "2026-12-03T10:36:53+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-11-30T21:47:26+00:00",
+      "sellingPrice": "19.90",
+      "reportedTotalCost": "12.45",
+      "unitSpread": "7.45",
+      "marginPct": 37.44,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "3.00"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.12"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.25"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "5.94"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.61"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.53"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/ThIIzQA8TUTt9fygIeqhz/bf7c8f88c471baf48adaf41d77d0f1d5/U-820-CDRMS-110_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/G1Toz5P5aPEGprxmgbFSy/af330f0cf7e6d2cf4cbd40a51ba9017b/U-820-CDRMS-110_EDITED_1.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/tpGW8DSyA6JS6qnl8mNcO/ffa893b2f4e4dd48a98bab91f3042619/U-820-CDRMS-062_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-03T10:36:53+00:00",
       "sellingPrice": "19.90",
       "reportedTotalCost": "12.45",
       "unitSpread": "7.45",

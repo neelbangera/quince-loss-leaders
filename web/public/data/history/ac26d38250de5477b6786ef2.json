@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-02T06:04:34+00:00",
+    "capturedAt": "2026-12-03T10:22:39+00:00",
     "sellingPrice": "79.90",
     "reportedTotalCost": "46.43",
     "unitSpread": "33.47",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "79.90",
     "highestPrice": "79.90",
     "lowestCost": "46.43",
     "highestCost": "46.43",
     "averageSpread": "33.47",
     "firstObservedAt": "2026-12-02T06:04:34+00:00",
-    "lastObservedAt": "2026-12-02T06:04:34+00:00"
+    "lastObservedAt": "2026-12-03T10:22:39+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-02T06:04:34+00:00",
+      "sellingPrice": "79.90",
+      "reportedTotalCost": "46.43",
+      "unitSpread": "33.47",
+      "marginPct": 41.89,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "27.50"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "3.80"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.23"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.12"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "9.48"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/1oHcHcxG7lBgUWYO8yTwA2/9f9f458734814ad31707f35265ee09c1/U-TEXT-40-GROD-9328_EDITED_2_22_22.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/eOGa0e27Xr3sp0jTzH4I2/f97e9aeae62388ac4f95371e1455d981/U-TEXT-57-GLDROD-088_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6ioHiaT3tCLiaujwzfcXoE/1afafbc48607c394672ea7faa82f0f89/U-TEXT-40-GROD-9231_EDITED.jpg?w=200&q=50&h=251&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-03T10:22:39+00:00",
       "sellingPrice": "79.90",
       "reportedTotalCost": "46.43",
       "unitSpread": "33.47",

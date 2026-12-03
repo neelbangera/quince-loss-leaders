@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-02T06:08:18+00:00",
+    "capturedAt": "2026-12-03T10:31:15+00:00",
     "sellingPrice": "24.90",
     "reportedTotalCost": "11.64",
     "unitSpread": "13.26",
@@ -70,16 +70,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 5,
+    "observationCount": 6,
     "lossObservations": 0,
-    "profitObservations": 5,
+    "profitObservations": 6,
     "lowestPrice": "19.90",
     "highestPrice": "24.90",
     "lowestCost": "11.64",
     "highestCost": "11.64",
-    "averageSpread": "12.26",
+    "averageSpread": "12.43",
     "firstObservedAt": "2026-10-13T19:29:27+00:00",
-    "lastObservedAt": "2026-12-02T06:08:18+00:00"
+    "lastObservedAt": "2026-12-03T10:31:15+00:00"
   },
   "history": [
     {
@@ -267,6 +267,52 @@
     },
     {
       "capturedAt": "2026-12-02T06:08:18+00:00",
+      "sellingPrice": "24.90",
+      "reportedTotalCost": "11.64",
+      "unitSpread": "13.26",
+      "marginPct": 53.25,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "2.60"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "2.90"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.20"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.39"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.72"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.83"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2JMYpcA3ZHA484zRJs6GB5/2dd5b1777d00cace9db0b487839bdde1/GRY_Quarter_Socks.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/5FqSNFWh36BAZkYfeFSIFM/0c7c7b0a45dc50a154440da1e2f0be1b/U--38-GRY_1408.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/48vAcl5wwesTKDo7tcqhVi/04388aab2082e4acb33620ee60b3d65a/U--38-GRY_1403.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-03T10:31:15+00:00",
       "sellingPrice": "24.90",
       "reportedTotalCost": "11.64",
       "unitSpread": "13.26",

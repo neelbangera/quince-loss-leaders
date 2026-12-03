@@ -23,18 +23,18 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-11-17T17:49:22+00:00",
+    "capturedAt": "2026-12-03T10:36:23+00:00",
     "sellingPrice": "2500.00",
-    "reportedTotalCost": "1131.85",
-    "unitSpread": "1368.15",
-    "marginPct": 54.73,
+    "reportedTotalCost": "1074.91",
+    "unitSpread": "1425.09",
+    "marginPct": 57.0,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
       {
         "label": "Materials",
         "type": "materials",
-        "amount": "867.38"
+        "amount": "833.30"
       },
       {
         "label": "Crafting Cost",
@@ -49,7 +49,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "17.58"
+        "amount": "0.00"
       },
       {
         "label": "Credit Card Fees",
@@ -59,7 +59,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "141.31"
+        "amount": "136.03"
       }
     ],
     "imageUrls": [
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 9,
+    "observationCount": 10,
     "lossObservations": 0,
-    "profitObservations": 9,
+    "profitObservations": 10,
     "lowestPrice": "2500.00",
     "highestPrice": "2500.00",
-    "lowestCost": "1118.89",
+    "lowestCost": "1074.91",
     "highestCost": "1134.75",
-    "averageSpread": "1369.47",
+    "averageSpread": "1375.03",
     "firstObservedAt": "2026-10-20T13:52:32+00:00",
-    "lastObservedAt": "2026-11-17T17:49:22+00:00"
+    "lastObservedAt": "2026-12-03T10:36:23+00:00"
   },
   "history": [
     {
@@ -478,6 +478,51 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "141.31"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2P1eAJA2zBsWe9EQn5Prl1/52f72697673394023153741768f177da/RNG-121_WG_0182_2_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3MDiCpnyeko0HoefSfxXmu/06ee9276e7a8ada8c57864481f17f0e2/RNG-121_WG_0110_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-03T10:36:23+00:00",
+      "sellingPrice": "2500.00",
+      "reportedTotalCost": "1074.91",
+      "unitSpread": "1425.09",
+      "marginPct": 57.0,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "833.30"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "42.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "0.00"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "61.28"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "136.03"
         }
       ],
       "imageUrls": [

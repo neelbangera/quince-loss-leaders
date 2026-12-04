@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-03T10:29:05+00:00",
+    "capturedAt": "2026-12-04T17:06:57+00:00",
     "sellingPrice": "34.90",
     "reportedTotalCost": "23.67",
     "unitSpread": "11.23",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "34.90",
     "highestPrice": "34.90",
     "lowestCost": "23.67",
     "highestCost": "23.67",
     "averageSpread": "11.23",
     "firstObservedAt": "2026-12-03T10:29:05+00:00",
-    "lastObservedAt": "2026-12-03T10:29:05+00:00"
+    "lastObservedAt": "2026-12-04T17:06:57+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-03T10:29:05+00:00",
+      "sellingPrice": "34.90",
+      "reportedTotalCost": "23.67",
+      "unitSpread": "11.23",
+      "marginPct": 32.18,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "5.03"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.63"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.16"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "9.41"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.97"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.47"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/yYzaS7E4z1y3wl0kxwziM/fc61f9e84b86d89049d421e67f059d75/U--1740-PINBROW-01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2pksENlkgIxzVPBH0APK37/18c010acaa601dae14df943b05535162/U--1740-PINBROW-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/667dVz4Vq7Y9oi4i6fqzxH/fad46561c439248d0ba0ce361b0b14e4/U--1740-PINBROW-03_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-04T17:06:57+00:00",
       "sellingPrice": "34.90",
       "reportedTotalCost": "23.67",
       "unitSpread": "11.23",

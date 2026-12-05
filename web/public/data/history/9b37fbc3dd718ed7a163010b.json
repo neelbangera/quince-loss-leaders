@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-04T17:15:14+00:00",
+    "capturedAt": "2026-12-05T17:20:02+00:00",
     "sellingPrice": "29.90",
     "reportedTotalCost": "24.79",
     "unitSpread": "5.11",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "29.90",
     "highestPrice": "29.90",
     "lowestCost": "24.79",
     "highestCost": "24.79",
     "averageSpread": "5.11",
     "firstObservedAt": "2026-12-04T17:15:14+00:00",
-    "lastObservedAt": "2026-12-04T17:15:14+00:00"
+    "lastObservedAt": "2026-12-05T17:20:02+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-04T17:15:14+00:00",
+      "sellingPrice": "29.90",
+      "reportedTotalCost": "24.79",
+      "unitSpread": "5.11",
+      "marginPct": 17.09,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "9.38"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "3.40"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.10"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.21"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.84"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.86"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6CZeWGL1UQGV4tXhE4wb8D/249b1657a6cf71aa00fad4ef6c60e103/U-TBLE-151-LAT-036_EDITED_Setof4.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4Ue9En50CaLl4luGawxByV/7b8e1c75f533c00deb6fe400f0c51a5f/U-TBLE-151-LAT-16-EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/7uVbzsp1VgMd5aX2TwYdWn/750a682f24ef1a0e21cec166f3a40f02/U-TBLE-151-LAT-14-EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-05T17:20:02+00:00",
       "sellingPrice": "29.90",
       "reportedTotalCost": "24.79",
       "unitSpread": "5.11",

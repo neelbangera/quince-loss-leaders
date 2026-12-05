@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-04T17:11:33+00:00",
+    "capturedAt": "2026-12-05T17:21:20+00:00",
     "sellingPrice": "44.90",
     "reportedTotalCost": "15.43",
     "unitSpread": "29.47",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "44.90",
     "highestPrice": "44.90",
     "lowestCost": "15.43",
     "highestCost": "15.43",
     "averageSpread": "29.47",
     "firstObservedAt": "2026-12-04T17:11:33+00:00",
-    "lastObservedAt": "2026-12-04T17:11:33+00:00"
+    "lastObservedAt": "2026-12-05T17:21:20+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-04T17:11:33+00:00",
+      "sellingPrice": "44.90",
+      "reportedTotalCost": "15.43",
+      "unitSpread": "29.47",
+      "marginPct": 65.63,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "5.54"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "2.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.50"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "4.86"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.22"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.31"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/5P4gdNosvVlz0LzgR5hJRY/c1cd8d8abd49e7d4168ddd1894fb0bb3/U-TEXT-59-GLABLU-22x22-3796_EDITED_1_.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2AY4YluUHj91LqxLzWy9OH/3f4e2b8a9ab21fb6ac5df2879fec0fa1/U-TEXT-59-GLABLU-22x22-3653_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3dtnZ5p8cZyl25LxCN6NqW/b51711f3999daa125d78fc5c07f7a8a9/U-TEXT-59-GLABLU-22x22-3703_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-05T17:21:20+00:00",
       "sellingPrice": "44.90",
       "reportedTotalCost": "15.43",
       "unitSpread": "29.47",

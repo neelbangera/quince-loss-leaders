@@ -25,23 +25,23 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-04T17:10:17+00:00",
+    "capturedAt": "2026-12-05T17:16:30+00:00",
     "sellingPrice": "219.90",
-    "reportedTotalCost": "157.36",
-    "unitSpread": "62.54",
-    "marginPct": 28.44,
+    "reportedTotalCost": "123.72",
+    "unitSpread": "96.18",
+    "marginPct": 43.74,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
       {
         "label": "Materials",
         "type": "materials",
-        "amount": "58.00"
+        "amount": "54.66"
       },
       {
         "label": "Crafting Cost",
         "type": "crafting_cost",
-        "amount": "38.00"
+        "amount": "36.44"
       },
       {
         "label": "Packaging",
@@ -51,7 +51,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "54.40"
+        "amount": "25.66"
       },
       {
         "label": "Credit Card Fees",
@@ -72,16 +72,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 5,
+    "observationCount": 6,
     "lossObservations": 0,
-    "profitObservations": 5,
+    "profitObservations": 6,
     "lowestPrice": "219.90",
     "highestPrice": "219.90",
-    "lowestCost": "157.36",
+    "lowestCost": "123.72",
     "highestCost": "157.36",
-    "averageSpread": "62.54",
+    "averageSpread": "68.15",
     "firstObservedAt": "2026-11-14T15:19:33+00:00",
-    "lastObservedAt": "2026-12-04T17:10:17+00:00"
+    "lastObservedAt": "2026-12-05T17:16:30+00:00"
   },
   "history": [
     {
@@ -300,6 +300,53 @@
           "label": "Freight & Handling",
           "type": "freight_handling",
           "amount": "54.40"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "4.96"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/1GGFCpgnVrBsi2WhO87d4X/f8cdff3be92f8e1ae3f1f05fdfecbfdf/kpp2302-576.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2ey2qGBoSVfYfEOikqBzDv/a35c8b3dc258b19f1dced67ac28d2508/kpp2302-front.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/gWffl1ETSxIBlvNPlefZW/eac6c0d78c59963622e33e37130169eb/kpp2302-texture.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2IOVcqo2F280M2TZSJabje/b6dd933c5d6edc2c1984be3a01c7607c/kpp2302-fold.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-05T17:16:30+00:00",
+      "sellingPrice": "219.90",
+      "reportedTotalCost": "123.72",
+      "unitSpread": "96.18",
+      "marginPct": 43.74,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "54.66"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "36.44"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "25.66"
         },
         {
           "label": "Credit Card Fees",

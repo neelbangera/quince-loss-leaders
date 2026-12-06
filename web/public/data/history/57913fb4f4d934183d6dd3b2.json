@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-05T17:20:29+00:00",
+    "capturedAt": "2026-12-06T17:27:29+00:00",
     "sellingPrice": "378.00",
     "reportedTotalCost": "299.79",
     "unitSpread": "78.21",
@@ -70,16 +70,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 2,
+    "observationCount": 3,
     "lossObservations": 0,
-    "profitObservations": 2,
+    "profitObservations": 3,
     "lowestPrice": "378.00",
     "highestPrice": "378.00",
     "lowestCost": "284.14",
     "highestCost": "299.79",
-    "averageSpread": "86.04",
+    "averageSpread": "83.43",
     "firstObservedAt": "2026-12-04T17:15:24+00:00",
-    "lastObservedAt": "2026-12-05T17:20:29+00:00"
+    "lastObservedAt": "2026-12-06T17:27:29+00:00"
   },
   "history": [
     {
@@ -130,6 +130,52 @@
     },
     {
       "capturedAt": "2026-12-05T17:20:29+00:00",
+      "sellingPrice": "378.00",
+      "reportedTotalCost": "299.79",
+      "unitSpread": "78.21",
+      "marginPct": 20.69,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "250.95"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "12.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "9.74"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "9.15"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "15.65"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2l4swWJoLnnFNjOi4cU0HQ/36dcd92657ad0c30d51c0493eae1050c/NECK-209-387_WG_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/6A5wNEkEDgPEgotJ4sEXz3/c846c4f005ae25c462c05e4aae8658ad/NECK-209-391_WG_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4mMvCqojw26Pcemq1Uv6kW/4cba1eec0fa79cebe8da867646e01cd9/NECK-209-397_WG_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-06T17:27:29+00:00",
       "sellingPrice": "378.00",
       "reportedTotalCost": "299.79",
       "unitSpread": "78.21",

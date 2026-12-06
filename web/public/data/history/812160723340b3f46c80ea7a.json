@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-05T17:17:32+00:00",
+    "capturedAt": "2026-12-06T17:19:08+00:00",
     "sellingPrice": "69.90",
     "reportedTotalCost": "63.23",
     "unitSpread": "6.67",
@@ -72,20 +72,67 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "69.90",
     "highestPrice": "69.90",
     "lowestCost": "63.23",
     "highestCost": "63.23",
     "averageSpread": "6.67",
     "firstObservedAt": "2026-12-05T17:17:32+00:00",
-    "lastObservedAt": "2026-12-05T17:17:32+00:00"
+    "lastObservedAt": "2026-12-06T17:19:08+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-05T17:17:32+00:00",
+      "sellingPrice": "69.90",
+      "reportedTotalCost": "63.23",
+      "unitSpread": "6.67",
+      "marginPct": 9.54,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "43.15"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.68"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.20"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "14.20"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/5jqGlpWqbtIp6zXD3wNaU2/724113a87ab2d0390192e73b871d4e76/U--1140-PURMARBLE-0139_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/615dY9lKywgIQERpSrVmh2/8d7aaa273ebde034a2d198ceaa524b69/U--1140-PURMARBLE-0153_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2anJntBa3HNq3gmQeapzc6/c5779d7856617b1931d8abe7a03f5917/U--1140-PURMARBLE-0142_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6HmXR2PlbnyLcbvu6N1zD0/b06c794aa3711d63261d6d3f46014574/U--1140-PURMARBLE-0157_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-06T17:19:08+00:00",
       "sellingPrice": "69.90",
       "reportedTotalCost": "63.23",
       "unitSpread": "6.67",

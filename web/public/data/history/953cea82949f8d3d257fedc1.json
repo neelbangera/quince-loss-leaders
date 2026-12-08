@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-07T22:05:29+00:00",
+    "capturedAt": "2026-12-08T20:29:13+00:00",
     "sellingPrice": "12.00",
     "reportedTotalCost": "7.08",
     "unitSpread": "4.92",
@@ -70,16 +70,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 27,
+    "observationCount": 28,
     "lossObservations": 0,
-    "profitObservations": 27,
+    "profitObservations": 28,
     "lowestPrice": "12.00",
     "highestPrice": "12.00",
     "lowestCost": "7.08",
     "highestCost": "7.77",
-    "averageSpread": "4.36",
+    "averageSpread": "4.38",
     "firstObservedAt": "2026-10-16T13:24:23+00:00",
-    "lastObservedAt": "2026-12-07T22:05:29+00:00"
+    "lastObservedAt": "2026-12-08T20:29:13+00:00"
   },
   "history": [
     {
@@ -1270,6 +1270,52 @@
     },
     {
       "capturedAt": "2026-12-07T22:05:29+00:00",
+      "sellingPrice": "12.00",
+      "reportedTotalCost": "7.08",
+      "unitSpread": "4.92",
+      "marginPct": 41.0,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "0.74"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.57"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.10"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "4.84"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.41"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.42"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6yMt9rdJGbLKr1Y7M41frk/d9cca7e9117d8459a4c8819a79af64bd/U--39-07441.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1XBb5G4Qh7iDODUinnmhDb/6d15e1913d06d1d8944854e51a35c8b0/U--39-BLK_1436.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5q76IMqDWopys1yVoQixRy/f804f021952d449676144ae3832c28de/U--39-BLK_1430.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-08T20:29:13+00:00",
       "sellingPrice": "12.00",
       "reportedTotalCost": "7.08",
       "unitSpread": "4.92",

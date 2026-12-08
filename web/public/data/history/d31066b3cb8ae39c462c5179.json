@@ -23,18 +23,18 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-07T21:56:00+00:00",
+    "capturedAt": "2026-12-08T20:43:29+00:00",
     "sellingPrice": "1300.00",
-    "reportedTotalCost": "665.90",
-    "unitSpread": "634.10",
-    "marginPct": 48.78,
+    "reportedTotalCost": "675.01",
+    "unitSpread": "624.99",
+    "marginPct": 48.08,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
       {
         "label": "Materials",
         "type": "materials",
-        "amount": "544.91"
+        "amount": "554.02"
       },
       {
         "label": "Crafting Cost",
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 6,
+    "observationCount": 7,
     "lossObservations": 0,
-    "profitObservations": 6,
+    "profitObservations": 7,
     "lowestPrice": "1300.00",
     "highestPrice": "1300.00",
     "lowestCost": "665.90",
     "highestCost": "721.81",
-    "averageSpread": "606.55",
+    "averageSpread": "609.19",
     "firstObservedAt": "2026-12-02T05:54:25+00:00",
-    "lastObservedAt": "2026-12-07T21:56:00+00:00"
+    "lastObservedAt": "2026-12-08T20:43:29+00:00"
   },
   "history": [
     {
@@ -318,6 +318,51 @@
           "label": "Materials",
           "type": "materials",
           "amount": "544.91"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "22.50"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "27.60"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "34.98"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "33.61"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4nYwJ3eGI9qMCldJoViHuh/8e5dfb647c7b5cf5713a4c99a05ad5e8/W-EARR-234-039_EDITED_WG.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/6YZ04LB8QJCLYE0XLMnSKl/6b0e8b935adc8a0acf739acf02614aaa/W-EARR-234-059_EDITED_WG.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-08T20:43:29+00:00",
+      "sellingPrice": "1300.00",
+      "reportedTotalCost": "675.01",
+      "unitSpread": "624.99",
+      "marginPct": 48.08,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "554.02"
         },
         {
           "label": "Crafting Cost",

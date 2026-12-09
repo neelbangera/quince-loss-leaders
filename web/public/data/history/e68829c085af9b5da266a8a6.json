@@ -23,11 +23,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-08T20:27:36+00:00",
+    "capturedAt": "2026-12-09T23:44:15+00:00",
     "sellingPrice": "298.00",
-    "reportedTotalCost": "185.99",
-    "unitSpread": "112.01",
-    "marginPct": 37.59,
+    "reportedTotalCost": "211.31",
+    "unitSpread": "86.69",
+    "marginPct": 29.09,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -49,7 +49,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "0.00"
+        "amount": "9.73"
       },
       {
         "label": "Credit Card Fees",
@@ -59,7 +59,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "0.00"
+        "amount": "15.59"
       }
     ],
     "imageUrls": [
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 89,
+    "observationCount": 90,
     "lossObservations": 0,
-    "profitObservations": 89,
+    "profitObservations": 90,
     "lowestPrice": "298.00",
     "highestPrice": "298.00",
     "lowestCost": "185.99",
     "highestCost": "237.19",
-    "averageSpread": "77.59",
+    "averageSpread": "77.69",
     "firstObservedAt": "2026-09-11T13:07:29+00:00",
-    "lastObservedAt": "2026-12-08T20:27:36+00:00"
+    "lastObservedAt": "2026-12-09T23:44:15+00:00"
   },
   "history": [
     {
@@ -3938,6 +3938,51 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "0.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/1kSfcTIaAtq0wIiIWj2Evi/9121ee1d86f72318af63e5c5e174ad29/NECK-45-YG-1.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/7hZ7TTGgtGKeXVplZvqQE8/a378ad4363197ad69394e10da54c7f99/NECK-45-YG-2.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-09T23:44:15+00:00",
+      "sellingPrice": "298.00",
+      "reportedTotalCost": "211.31",
+      "unitSpread": "86.69",
+      "marginPct": 29.09,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "161.93"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "13.95"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "9.73"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "7.81"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "15.59"
         }
       ],
       "imageUrls": [

@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-09T23:45:20+00:00",
+    "capturedAt": "2026-12-11T01:49:10+00:00",
     "sellingPrice": "22.90",
     "reportedTotalCost": "22.00",
     "unitSpread": "0.90",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "22.90",
     "highestPrice": "22.90",
     "lowestCost": "22.00",
     "highestCost": "22.00",
     "averageSpread": "0.90",
     "firstObservedAt": "2026-12-09T23:45:20+00:00",
-    "lastObservedAt": "2026-12-09T23:45:20+00:00"
+    "lastObservedAt": "2026-12-11T01:49:10+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-09T23:45:20+00:00",
+      "sellingPrice": "22.90",
+      "reportedTotalCost": "22.00",
+      "unitSpread": "0.90",
+      "marginPct": 3.93,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "3.69"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.93"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.27"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "13.76"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.69"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.66"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/sZbUCGsa7RzyCf1nsGPKj/8448c3053674f693923075da93ef104a/U--1979-JOURNEYS-01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/7EODDBHiy7CZjJzjny3IVm/3efc48a351f88b29597a1e72cbda374a/U--1979-JOURNEYS-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-11T01:49:10+00:00",
       "sellingPrice": "22.90",
       "reportedTotalCost": "22.00",
       "unitSpread": "0.90",

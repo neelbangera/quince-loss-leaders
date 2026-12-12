@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-11T01:54:01+00:00",
+    "capturedAt": "2026-12-12T01:47:24+00:00",
     "sellingPrice": "129.90",
     "reportedTotalCost": "87.62",
     "unitSpread": "42.28",
@@ -72,16 +72,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 2,
+    "observationCount": 3,
     "lossObservations": 0,
-    "profitObservations": 2,
+    "profitObservations": 3,
     "lowestPrice": "129.90",
     "highestPrice": "129.90",
     "lowestCost": "87.62",
     "highestCost": "87.62",
     "averageSpread": "42.28",
     "firstObservedAt": "2026-12-09T23:49:34+00:00",
-    "lastObservedAt": "2026-12-11T01:54:01+00:00"
+    "lastObservedAt": "2026-12-12T01:47:24+00:00"
   },
   "history": [
     {
@@ -133,6 +133,53 @@
     },
     {
       "capturedAt": "2026-12-11T01:54:01+00:00",
+      "sellingPrice": "129.90",
+      "reportedTotalCost": "87.62",
+      "unitSpread": "42.28",
+      "marginPct": 32.55,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "44.00"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "28.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "13.47"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.15"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4k2Wy7k3HsdwVDqAwiZ4tr/9d4b03e6218e44fd2e6968d8efd6ac63/CHARSCHR-5GRN.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/5rmD0UXSX7Nj7VGXGIfvVs/1f0d6b61f72948390fba1c9bd40eebf9/CHARSCHR-5GRN_1.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5qFCsqx81980lAAUkNDvCF/0cb2c3b4900bee388887da3e1c78db94/CHARSCHR-5GRN_7.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5hTtncFjx89HXf6k9PkFcA/3a140acabdd5aff47332a7ca3ba7d319/CHARSCHR-5GRN_2.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-12T01:47:24+00:00",
       "sellingPrice": "129.90",
       "reportedTotalCost": "87.62",
       "unitSpread": "42.28",

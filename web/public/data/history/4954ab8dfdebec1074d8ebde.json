@@ -26,11 +26,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-11T01:42:20+00:00",
+    "capturedAt": "2026-12-12T01:33:49+00:00",
     "sellingPrice": "60.00",
-    "reportedTotalCost": "26.66",
-    "unitSpread": "33.34",
-    "marginPct": 55.57,
+    "reportedTotalCost": "41.74",
+    "unitSpread": "18.26",
+    "marginPct": 30.43,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -52,7 +52,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "0.00"
+        "amount": "15.08"
       },
       {
         "label": "Credit Card Fees",
@@ -74,16 +74,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 2,
+    "observationCount": 3,
     "lossObservations": 0,
-    "profitObservations": 2,
+    "profitObservations": 3,
     "lowestPrice": "60.00",
     "highestPrice": "60.00",
     "lowestCost": "26.66",
-    "highestCost": "26.66",
-    "averageSpread": "33.34",
+    "highestCost": "41.74",
+    "averageSpread": "28.31",
     "firstObservedAt": "2026-12-09T23:44:57+00:00",
-    "lastObservedAt": "2026-12-11T01:42:20+00:00"
+    "lastObservedAt": "2026-12-12T01:33:49+00:00"
   },
   "history": [
     {
@@ -162,6 +162,54 @@
           "label": "Freight & Handling",
           "type": "freight_handling",
           "amount": "0.00"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.06"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "6.59"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2chWu2q9EW4OPepsAVs7HG/e4defeeabaccde6fd08236487a86bca2/W-PNT-254-CHABLA-01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1YKrcV9aevjcw7mB4wnW62/ccc9fb29fd0be702044bb955b2b3bbb2/W-PNT-254-CHABLA-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4B1MPGzm1clmf0mKPja4A2/21cc2af25ccb7222d29d65ba33d5fed7/W-PNT-254-CHABLA-03_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/20iv9OovVT1nKrnL3rEw1M/d4923a71379bb608e048a83e09ac904e/W-PNT-254-CHABLA-04_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/61fcZ5HOPC1WxFRdxqBSYy/3f2115b1306640d13b3ae816588d1e0d/W-PNT-254-CHABLA-05_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-12T01:33:49+00:00",
+      "sellingPrice": "60.00",
+      "reportedTotalCost": "41.74",
+      "unitSpread": "18.26",
+      "marginPct": 30.43,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "11.24"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "6.53"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.24"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "15.08"
         },
         {
           "label": "Credit Card Fees",

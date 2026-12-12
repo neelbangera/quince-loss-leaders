@@ -27,11 +27,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-11T01:39:44+00:00",
+    "capturedAt": "2026-12-12T01:35:47+00:00",
     "sellingPrice": "109.90",
-    "reportedTotalCost": "84.48",
-    "unitSpread": "25.42",
-    "marginPct": 23.13,
+    "reportedTotalCost": "84.02",
+    "unitSpread": "25.88",
+    "marginPct": 23.55,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -53,7 +53,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "13.93"
+        "amount": "13.47"
       },
       {
         "label": "Credit Card Fees",
@@ -76,16 +76,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 8,
+    "observationCount": 9,
     "lossObservations": 0,
-    "profitObservations": 8,
+    "profitObservations": 9,
     "lowestPrice": "109.90",
     "highestPrice": "109.90",
-    "lowestCost": "84.48",
+    "lowestCost": "84.02",
     "highestCost": "84.48",
-    "averageSpread": "25.42",
+    "averageSpread": "25.47",
     "firstObservedAt": "2026-12-03T10:19:37+00:00",
-    "lastObservedAt": "2026-12-11T01:39:44+00:00"
+    "lastObservedAt": "2026-12-12T01:35:47+00:00"
   },
   "history": [
     {
@@ -459,6 +459,55 @@
           "label": "Freight & Handling",
           "type": "freight_handling",
           "amount": "13.93"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.55"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2iWcKBsqQK7dOMGnWWcCLl/6637401baf557b594c9520fc10697abb/U-RUG-724-NEU-5X8-0177_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/5G6bjefPBDhrh0h9uPCfOF/62f1882f86190e8e03d130927644cc20/U-RUG-724-NEU-5X8-0021_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4L9CgesocHjxZunansRyAX/fcfd20086fa1da99b7c74047501878aa/U-RUG-724-NEU-5X8-0024_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6j1OZcne8iPFkP27dccgjy/845cda235c799519de2e93019e3d23d0/U-RUG-724-NEU-26X8RUNNER-0141x_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/7qiR9SJk1Y3LGpJ0SHzJ37/97d54deba8c4fad74f9c7c9825a538d2/U-RUG-724-NEU-5X8-0009_EDITED.jpg?w=200&q=50&h=251&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2FdfJnRafjAQbezUBawj23/45b495c07d31004e92122104887e0e6f/U-RUG-724-NEU-5X8-0183_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-12T01:35:47+00:00",
+      "sellingPrice": "109.90",
+      "reportedTotalCost": "84.02",
+      "unitSpread": "25.88",
+      "marginPct": 23.55,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "37.00"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "29.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "13.47"
         },
         {
           "label": "Credit Card Fees",

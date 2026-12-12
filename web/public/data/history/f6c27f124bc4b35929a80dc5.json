@@ -26,7 +26,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-02T06:05:14+00:00",
+    "capturedAt": "2026-12-12T01:50:15+00:00",
     "sellingPrice": "60.00",
     "reportedTotalCost": "33.58",
     "unitSpread": "26.42",
@@ -74,20 +74,68 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "60.00",
     "highestPrice": "60.00",
     "lowestCost": "33.58",
     "highestCost": "33.58",
     "averageSpread": "26.42",
     "firstObservedAt": "2026-12-02T06:05:14+00:00",
-    "lastObservedAt": "2026-12-02T06:05:14+00:00"
+    "lastObservedAt": "2026-12-12T01:50:15+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-02T06:05:14+00:00",
+      "sellingPrice": "60.00",
+      "reportedTotalCost": "33.58",
+      "unitSpread": "26.42",
+      "marginPct": 44.03,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "15.61"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "6.65"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.50"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.56"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.39"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "4.87"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2xuplnUoy4rc8OKXSKJ1Mf/b3ec7a6972ac21d34a30d9412d2ddfb3/W-PNT-240-FREBLU_01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3odPeqlWN5qUzfIqShqchL/1cedb6fc07ba6bfeca531e84517a6128/W-PNT-240-FREBLU_02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6ZgRlL59XoHWTjDkym00SX/2c4dfe83d9ffd98e057b159860dcee90/W-PNT-240-FREBLU_04_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/36yndPs9fuNrub0SiNvAMW/3f2de3a7d99627483b339267298d68f0/W-PNT-240-FREBLU_03_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3hBXfrfUGoX6uaBH88jaB5/1b6cf7677dff32ef804990e6a0980f52/W-PNT-240-FREBLU_05_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-12T01:50:15+00:00",
       "sellingPrice": "60.00",
       "reportedTotalCost": "33.58",
       "unitSpread": "26.42",

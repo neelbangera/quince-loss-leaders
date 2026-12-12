@@ -23,11 +23,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-10-28T15:08:51+00:00",
+    "capturedAt": "2026-12-12T01:33:53+00:00",
     "sellingPrice": "269.90",
-    "reportedTotalCost": "208.93",
-    "unitSpread": "60.97",
-    "marginPct": 22.59,
+    "reportedTotalCost": "214.89",
+    "unitSpread": "55.01",
+    "marginPct": 20.38,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -49,7 +49,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "18.99"
+        "amount": "24.95"
       },
       {
         "label": "Credit Card Fees",
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "269.90",
     "highestPrice": "269.90",
     "lowestCost": "208.93",
-    "highestCost": "208.93",
-    "averageSpread": "60.97",
+    "highestCost": "214.89",
+    "averageSpread": "57.99",
     "firstObservedAt": "2026-10-28T15:08:51+00:00",
-    "lastObservedAt": "2026-10-28T15:08:51+00:00"
+    "lastObservedAt": "2026-12-12T01:33:53+00:00"
   },
   "history": [
     {
@@ -108,6 +108,51 @@
           "label": "Freight & Handling",
           "type": "freight_handling",
           "amount": "18.99"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "6.05"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/11V02gqM3c3OiWNPcsv4Gp/c140d7586f1cc882aac1cc45fde58bd2/Tea_Tree_White_Hero.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3jxu1bbILfX4r4KjuuLqKE/5d8fc2e29470abf274a5993eb47dd670/Tea_Tree_White_16X20.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-12T01:33:53+00:00",
+      "sellingPrice": "269.90",
+      "reportedTotalCost": "214.89",
+      "unitSpread": "55.01",
+      "marginPct": 20.38,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "86.64"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "88.41"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "8.84"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "24.95"
         },
         {
           "label": "Credit Card Fees",

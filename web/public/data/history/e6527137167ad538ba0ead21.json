@@ -23,18 +23,18 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-11T01:46:21+00:00",
+    "capturedAt": "2026-12-12T01:34:48+00:00",
     "sellingPrice": "288.00",
-    "reportedTotalCost": "149.32",
-    "unitSpread": "138.68",
-    "marginPct": 48.15,
+    "reportedTotalCost": "156.41",
+    "unitSpread": "131.59",
+    "marginPct": 45.69,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
       {
         "label": "Materials",
         "type": "materials",
-        "amount": "107.13"
+        "amount": "110.53"
       },
       {
         "label": "Crafting Cost",
@@ -49,7 +49,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "9.14"
+        "amount": "0.00"
       },
       {
         "label": "Credit Card Fees",
@@ -59,7 +59,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "9.77"
+        "amount": "22.60"
       }
     ],
     "imageUrls": [
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 5,
+    "observationCount": 6,
     "lossObservations": 0,
-    "profitObservations": 5,
+    "profitObservations": 6,
     "lowestPrice": "288.00",
     "highestPrice": "288.00",
     "lowestCost": "149.32",
-    "highestCost": "149.32",
-    "averageSpread": "138.68",
+    "highestCost": "156.41",
+    "averageSpread": "137.50",
     "firstObservedAt": "2026-12-06T17:21:37+00:00",
-    "lastObservedAt": "2026-12-11T01:46:21+00:00"
+    "lastObservedAt": "2026-12-12T01:34:48+00:00"
   },
   "history": [
     {
@@ -298,6 +298,51 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "9.77"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/3lr2xodFq5oRv4KQwhPtdp/9bd89a4143a3510b4184c9ddcdfe8dae/W-EARR-219-248_Silver_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/7aZ7Ft9Nab2y83WL8OCJ5k/a0a287753392a5af809415452c898ba5/W-EARR-218-YG-407_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-12T01:34:48+00:00",
+      "sellingPrice": "288.00",
+      "reportedTotalCost": "156.41",
+      "unitSpread": "131.59",
+      "marginPct": 45.69,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "110.53"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "12.73"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "0.00"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "8.25"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "22.60"
         }
       ],
       "imageUrls": [

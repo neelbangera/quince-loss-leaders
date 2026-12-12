@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-11T01:51:49+00:00",
+    "capturedAt": "2026-12-12T01:45:18+00:00",
     "sellingPrice": "64.90",
     "reportedTotalCost": "32.60",
     "unitSpread": "32.30",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "64.90",
     "highestPrice": "64.90",
     "lowestCost": "32.60",
     "highestCost": "32.60",
     "averageSpread": "32.30",
     "firstObservedAt": "2026-12-11T01:51:49+00:00",
-    "lastObservedAt": "2026-12-11T01:51:49+00:00"
+    "lastObservedAt": "2026-12-12T01:45:18+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-11T01:51:49+00:00",
+      "sellingPrice": "64.90",
+      "reportedTotalCost": "32.60",
+      "unitSpread": "32.30",
+      "marginPct": 49.77,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "9.56"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.51"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.63"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "17.58"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.65"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.67"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/5yFNgCKVE0gQlYd7SDgnLV/ca14cd6fe1a35b64e22e17fd495af640/U-BEDD-600-SIEBOU-0077_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/7E8QfFyFf1CMPJVjFPyQFX/86692fb781c1ad31b2793acbd389f3e8/U-BEDD-550-SIEBOU-0135_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6czT6eUNAcM6qQfZoWcyCl/06613359d87139cb9a4d85147de1d078/U-BEDD-600-SIEBOU-0088_EDITED.jpg?w=200&q=50&h=251&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-12T01:45:18+00:00",
       "sellingPrice": "64.90",
       "reportedTotalCost": "32.60",
       "unitSpread": "32.30",

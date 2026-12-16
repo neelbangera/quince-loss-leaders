@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-16T04:06:23+00:00",
+    "capturedAt": "2026-12-16T18:57:00+00:00",
     "sellingPrice": "149.90",
     "reportedTotalCost": "116.69",
     "unitSpread": "33.21",
@@ -72,20 +72,67 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "149.90",
     "highestPrice": "149.90",
     "lowestCost": "116.69",
     "highestCost": "116.69",
     "averageSpread": "33.21",
     "firstObservedAt": "2026-12-16T04:06:23+00:00",
-    "lastObservedAt": "2026-12-16T04:06:23+00:00"
+    "lastObservedAt": "2026-12-16T18:57:00+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-16T04:06:23+00:00",
+      "sellingPrice": "149.90",
+      "reportedTotalCost": "116.69",
+      "unitSpread": "33.21",
+      "marginPct": 22.15,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "56.70"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "22.68"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.62"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "13.04"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "3.86"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "18.79"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/11W9JJhjL32xp3DKhtlVLq/261fbaa0908f48c95d01d738d28e7087/U-DCP-58-CHAR-20X20-0175_set_of_2_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/6fuT9xlyNZ2lrGyFiZ1xyi/c124b95b9c12e21d55bb3594a2180634/U-DCP-58-CHAR-20X20-0140_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2tgLAb3rgUppPKHszAlc0v/938a97d6e759e5fd63a400317c7c897b/U-DCP-58-0203_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3xM0pn4yA0LPJ8JJ8q3BHL/8887a96185b04fe711d92096eee648db/U-DCP-58-CHAR-12X20-0119_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-16T18:57:00+00:00",
       "sellingPrice": "149.90",
       "reportedTotalCost": "116.69",
       "unitSpread": "33.21",

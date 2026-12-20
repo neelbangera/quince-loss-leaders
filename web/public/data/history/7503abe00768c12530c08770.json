@@ -8,17 +8,31 @@
     "brand": "Quince",
     "department": "women",
     "departmentLabel": "Women",
-    "category": "jewelry",
-    "categoryLabel": "Jewelry",
+    "category": "home-decor",
+    "categoryLabel": "Home Decor",
     "currency": "USD",
-    "hasExorbitantFees": false
+    "hasExorbitantFees": false,
+    "parentProductId": "1258",
+    "variantLabel": "Nude / One Size",
+    "variantSize": "Nude",
+    "variantColor": "One Size",
+    "imageUrl": "https://images.quince.com/r6YQGD1yCJwmsVfIrYcpJ/3c689f00642fb895e84299aff69bd206/jewlery_box_5_BLK.jpg?fm=webP&q=90&w=1600",
+    "imageUrls": [
+      "https://images.quince.com/r6YQGD1yCJwmsVfIrYcpJ/3c689f00642fb895e84299aff69bd206/jewlery_box_5_BLK.jpg?fm=webP&q=90&w=1600",
+      "https://images.quince.com/6GmFFnFt3CaMbZQi1b16EW/9250599e40a8683d7cbae21a1204f11d/jewlery_box_6_BLK.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/0ZNAISVcZM1OT8psimx6H/01bdcca031e50881d0930de0c337ae31/jewlery_box_7_BLK.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/3XQmeBk5FLb4Z7Bh1UWTOn/edcb4459e7bad0cdff7d02c3aa1141a5/jewlery_box_2.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/4QgZfweT3XLzEUPKFpxBXs/f2a3da7842aa8ff3f81fb4dc9693ffbd/jewlery_box_3.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/6rn8ixh7sUISYtzratiH7e/368bbe9770a784c69fae894f797c3d5c/jewlery_box.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/2LiyuG3wZ4Wj5IoJYBHT4E/2a21b6b5d814f5b8f1bf1c2ed1e04704/jewlery_box_4_Black.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+    ]
   },
   "current": {
-    "capturedAt": "2026-09-28T16:51:16+00:00",
+    "capturedAt": "2026-12-20T14:51:29+00:00",
     "sellingPrice": "79.90",
-    "reportedTotalCost": "43.92",
-    "unitSpread": "35.98",
-    "marginPct": 45.03,
+    "reportedTotalCost": "43.16",
+    "unitSpread": "36.74",
+    "marginPct": 45.98,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -40,31 +54,40 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "4.54"
+        "amount": "3.79"
       },
       {
         "label": "Credit Card Fees",
         "type": "credit_card_fees",
-        "amount": "2.04"
+        "amount": "2.03"
       },
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
         "amount": "12.35"
       }
+    ],
+    "imageUrls": [
+      "https://images.quince.com/r6YQGD1yCJwmsVfIrYcpJ/3c689f00642fb895e84299aff69bd206/jewlery_box_5_BLK.jpg?fm=webP&q=90&w=1600",
+      "https://images.quince.com/6GmFFnFt3CaMbZQi1b16EW/9250599e40a8683d7cbae21a1204f11d/jewlery_box_6_BLK.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/0ZNAISVcZM1OT8psimx6H/01bdcca031e50881d0930de0c337ae31/jewlery_box_7_BLK.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/3XQmeBk5FLb4Z7Bh1UWTOn/edcb4459e7bad0cdff7d02c3aa1141a5/jewlery_box_2.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/4QgZfweT3XLzEUPKFpxBXs/f2a3da7842aa8ff3f81fb4dc9693ffbd/jewlery_box_3.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/6rn8ixh7sUISYtzratiH7e/368bbe9770a784c69fae894f797c3d5c/jewlery_box.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/2LiyuG3wZ4Wj5IoJYBHT4E/2a21b6b5d814f5b8f1bf1c2ed1e04704/jewlery_box_4_Black.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
     ]
   },
   "analytics": {
-    "observationCount": 19,
+    "observationCount": 20,
     "lossObservations": 0,
-    "profitObservations": 19,
+    "profitObservations": 20,
     "lowestPrice": "79.90",
     "highestPrice": "79.90",
-    "lowestCost": "43.92",
+    "lowestCost": "43.16",
     "highestCost": "43.92",
-    "averageSpread": "35.98",
+    "averageSpread": "36.02",
     "firstObservedAt": "2026-09-01T13:35:53+00:00",
-    "lastObservedAt": "2026-09-28T16:51:16+00:00"
+    "lastObservedAt": "2026-12-20T14:51:29+00:00"
   },
   "history": [
     {
@@ -844,6 +867,56 @@
           "type": "duties_taxes_fees",
           "amount": "12.35"
         }
+      ]
+    },
+    {
+      "capturedAt": "2026-12-20T14:51:29+00:00",
+      "sellingPrice": "79.90",
+      "reportedTotalCost": "43.16",
+      "unitSpread": "36.74",
+      "marginPct": 45.98,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "11.16"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "11.69"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.14"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.79"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.03"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "12.35"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/r6YQGD1yCJwmsVfIrYcpJ/3c689f00642fb895e84299aff69bd206/jewlery_box_5_BLK.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/6GmFFnFt3CaMbZQi1b16EW/9250599e40a8683d7cbae21a1204f11d/jewlery_box_6_BLK.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/0ZNAISVcZM1OT8psimx6H/01bdcca031e50881d0930de0c337ae31/jewlery_box_7_BLK.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3XQmeBk5FLb4Z7Bh1UWTOn/edcb4459e7bad0cdff7d02c3aa1141a5/jewlery_box_2.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4QgZfweT3XLzEUPKFpxBXs/f2a3da7842aa8ff3f81fb4dc9693ffbd/jewlery_box_3.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6rn8ixh7sUISYtzratiH7e/368bbe9770a784c69fae894f797c3d5c/jewlery_box.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2LiyuG3wZ4Wj5IoJYBHT4E/2a21b6b5d814f5b8f1bf1c2ed1e04704/jewlery_box_4_Black.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
       ]
     }
   ]

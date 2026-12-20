@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-19T14:24:41+00:00",
+    "capturedAt": "2026-12-20T14:32:59+00:00",
     "sellingPrice": "50.00",
     "reportedTotalCost": "19.33",
     "unitSpread": "30.67",
@@ -70,16 +70,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 5,
+    "observationCount": 6,
     "lossObservations": 0,
-    "profitObservations": 5,
+    "profitObservations": 6,
     "lowestPrice": "50.00",
     "highestPrice": "50.00",
     "lowestCost": "19.33",
     "highestCost": "19.33",
     "averageSpread": "30.67",
     "firstObservedAt": "2026-12-16T04:05:53+00:00",
-    "lastObservedAt": "2026-12-19T14:24:41+00:00"
+    "lastObservedAt": "2026-12-20T14:32:59+00:00"
   },
   "history": [
     {
@@ -268,6 +268,52 @@
     },
     {
       "capturedAt": "2026-12-19T14:24:41+00:00",
+      "sellingPrice": "50.00",
+      "reportedTotalCost": "19.33",
+      "unitSpread": "30.67",
+      "marginPct": 61.34,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "7.50"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "2.75"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.87"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.41"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.80"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6r9Wsbs7UY1QPqYfOY57pE/13356b91cab7b8c8fe2b423705c58766/W-SUN-2_0104_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3hP3KuzrD91I84wCflx6v/90cefc77deebd029f4e61a085cb79ef9/W-SUN-2_0103_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2N5EqgyUEtf9qz2RcKPb7K/6a6a5437687728ba213e2c3a318d194c/W-SUN-2_0102_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-20T14:32:59+00:00",
       "sellingPrice": "50.00",
       "reportedTotalCost": "19.33",
       "unitSpread": "30.67",

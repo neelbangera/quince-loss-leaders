@@ -8,17 +8,28 @@
     "brand": "Quince",
     "department": "home",
     "departmentLabel": "Home",
-    "category": "home-decor",
-    "categoryLabel": "Home Decor",
+    "category": "bath",
+    "categoryLabel": "Bath",
     "currency": "USD",
-    "hasExorbitantFees": false
+    "hasExorbitantFees": false,
+    "parentProductId": "1113",
+    "variantLabel": "White / One Size",
+    "variantSize": "White",
+    "variantColor": "One Size",
+    "imageUrl": "https://images.quince.com/4ZmPHQl5DdWlRbperTSqmX/b642f01671e558bc79e768b9fc2ce0bf/ShowerCurtainWaffle_White_492.jpg?fm=webP&q=90&w=1600",
+    "imageUrls": [
+      "https://images.quince.com/4ZmPHQl5DdWlRbperTSqmX/b642f01671e558bc79e768b9fc2ce0bf/ShowerCurtainWaffle_White_492.jpg?fm=webP&q=90&w=1600",
+      "https://images.quince.com/2rQl3kLVYH60d6OIgeJ8Sg/8e0305c96bedf77a31f99aeb9871a1e2/ShowerCurtainWaffle_White_495.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/58K2JuGq62yKvlodgkvkyr/b6390611f4226a5b175d081c09ff47f7/ShowerCurtainWaffle_White_499.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/6LNiZJQnbgQlJUJ7TQQIX3/7a12fec03eb89a87c3f51219d762d92d/ShowerCurtainWaffle_White_498.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+    ]
   },
   "current": {
-    "capturedAt": "2026-09-09T13:18:12+00:00",
+    "capturedAt": "2026-12-20T14:53:57+00:00",
     "sellingPrice": "49.90",
-    "reportedTotalCost": "28.31",
-    "unitSpread": "21.59",
-    "marginPct": 43.27,
+    "reportedTotalCost": "26.06",
+    "unitSpread": "23.84",
+    "marginPct": 47.78,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -40,7 +51,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "9.27"
+        "amount": "7.02"
       },
       {
         "label": "Credit Card Fees",
@@ -52,19 +63,25 @@
         "type": "duties_taxes_fees",
         "amount": "3.00"
       }
+    ],
+    "imageUrls": [
+      "https://images.quince.com/4ZmPHQl5DdWlRbperTSqmX/b642f01671e558bc79e768b9fc2ce0bf/ShowerCurtainWaffle_White_492.jpg?fm=webP&q=90&w=1600",
+      "https://images.quince.com/2rQl3kLVYH60d6OIgeJ8Sg/8e0305c96bedf77a31f99aeb9871a1e2/ShowerCurtainWaffle_White_495.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/58K2JuGq62yKvlodgkvkyr/b6390611f4226a5b175d081c09ff47f7/ShowerCurtainWaffle_White_499.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+      "https://images.quince.com/6LNiZJQnbgQlJUJ7TQQIX3/7a12fec03eb89a87c3f51219d762d92d/ShowerCurtainWaffle_White_498.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
     ]
   },
   "analytics": {
-    "observationCount": 12,
+    "observationCount": 13,
     "lossObservations": 0,
-    "profitObservations": 12,
+    "profitObservations": 13,
     "lowestPrice": "49.90",
     "highestPrice": "49.90",
-    "lowestCost": "28.31",
+    "lowestCost": "26.06",
     "highestCost": "28.31",
-    "averageSpread": "21.59",
+    "averageSpread": "21.76",
     "firstObservedAt": "2026-08-29T21:27:00+00:00",
-    "lastObservedAt": "2026-09-09T13:18:12+00:00"
+    "lastObservedAt": "2026-12-20T14:53:57+00:00"
   },
   "history": [
     {
@@ -557,6 +574,53 @@
           "type": "duties_taxes_fees",
           "amount": "3.00"
         }
+      ]
+    },
+    {
+      "capturedAt": "2026-12-20T14:53:57+00:00",
+      "sellingPrice": "49.90",
+      "reportedTotalCost": "26.06",
+      "unitSpread": "23.84",
+      "marginPct": 47.78,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "10.76"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "3.50"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.50"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.02"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.28"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4ZmPHQl5DdWlRbperTSqmX/b642f01671e558bc79e768b9fc2ce0bf/ShowerCurtainWaffle_White_492.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2rQl3kLVYH60d6OIgeJ8Sg/8e0305c96bedf77a31f99aeb9871a1e2/ShowerCurtainWaffle_White_495.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/58K2JuGq62yKvlodgkvkyr/b6390611f4226a5b175d081c09ff47f7/ShowerCurtainWaffle_White_499.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6LNiZJQnbgQlJUJ7TQQIX3/7a12fec03eb89a87c3f51219d762d92d/ShowerCurtainWaffle_White_498.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
       ]
     }
   ]

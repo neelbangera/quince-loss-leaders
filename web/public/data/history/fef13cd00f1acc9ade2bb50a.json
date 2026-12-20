@@ -26,7 +26,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-19T14:30:55+00:00",
+    "capturedAt": "2026-12-20T14:39:43+00:00",
     "sellingPrice": "19.90",
     "reportedTotalCost": "17.88",
     "unitSpread": "2.02",
@@ -74,20 +74,68 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "19.90",
     "highestPrice": "19.90",
     "lowestCost": "17.88",
     "highestCost": "17.88",
     "averageSpread": "2.02",
     "firstObservedAt": "2026-12-19T14:30:55+00:00",
-    "lastObservedAt": "2026-12-19T14:30:55+00:00"
+    "lastObservedAt": "2026-12-20T14:39:43+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-19T14:30:55+00:00",
+      "sellingPrice": "19.90",
+      "reportedTotalCost": "17.88",
+      "unitSpread": "2.02",
+      "marginPct": 10.15,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "3.20"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.80"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.71"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.63"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "4.24"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/1R1x1wrU2KE8b3YxLPHxT1/b088726b9d130b956ee21d0c1f5e1f65/U--987-UNIRAIN-0088_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/J0lrCqjmSx5sukmCm7kr6/8d0050f66276bcdcf633f7fccb25f7b7/U--987-UNIRAIN-01.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3tjEAwQZYjm5MUCoLk2YB9/747ad68301d8ba3c33fc1cc23be5cc01/U--987-UNIRAIN-0148_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6VLi2xQ3oWV3s0w9Go8X0Q/7e9b2328dbfb439726460a8376132ed4/U--987-UNIRAIN-0153_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/7g3NbJrEKDqQSE9gokm5qU/3ef036f2a7bb95abd96d886ddfff1b83/U--987-UNIRAIN-0154_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-20T14:39:43+00:00",
       "sellingPrice": "19.90",
       "reportedTotalCost": "17.88",
       "unitSpread": "2.02",

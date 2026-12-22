@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:55:42+00:00",
+    "capturedAt": "2026-12-22T16:10:12+00:00",
     "sellingPrice": "39.90",
     "reportedTotalCost": "16.86",
     "unitSpread": "23.04",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "39.90",
     "highestPrice": "39.90",
     "lowestCost": "16.86",
     "highestCost": "16.86",
     "averageSpread": "23.04",
     "firstObservedAt": "2026-12-20T14:55:42+00:00",
-    "lastObservedAt": "2026-12-20T14:55:42+00:00"
+    "lastObservedAt": "2026-12-22T16:10:12+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-20T14:55:42+00:00",
+      "sellingPrice": "39.90",
+      "reportedTotalCost": "16.86",
+      "unitSpread": "23.04",
+      "marginPct": 57.74,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "2.90"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "2.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "8.86"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.11"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.99"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6i5hDbgSSfnb979wH5bWdj/df8d4cd6cfa69168a816c460da3842ae/U-TEXT-13-OLV-20-20-2950_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3BfEnNkMP0kQIyzoyuBjpM/da9a8ca639571a7de23e6f8cbdb16347/U-TEXT-13-OLV-20-20-0039_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4H3sscKP8dbLo87DgFpwMC/4bb92c0043695e0fc8a0374ca60309bf/U-TEXT-13-OLV-2852_UNEDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-22T16:10:12+00:00",
       "sellingPrice": "39.90",
       "reportedTotalCost": "16.86",
       "unitSpread": "23.04",

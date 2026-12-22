@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:54:59+00:00",
+    "capturedAt": "2026-12-22T16:10:00+00:00",
     "sellingPrice": "34.90",
     "reportedTotalCost": "23.99",
     "unitSpread": "10.91",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "34.90",
     "highestPrice": "34.90",
     "lowestCost": "23.99",
     "highestCost": "23.99",
     "averageSpread": "10.91",
     "firstObservedAt": "2026-12-20T14:54:59+00:00",
-    "lastObservedAt": "2026-12-20T14:54:59+00:00"
+    "lastObservedAt": "2026-12-22T16:10:00+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-20T14:54:59+00:00",
+      "sellingPrice": "34.90",
+      "reportedTotalCost": "23.99",
+      "unitSpread": "10.91",
+      "marginPct": 31.26,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "10.20"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "8.15"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.96"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "4.68"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/7kqxdGJYMKEFGzWsQpace8/cf43ea1f9be76477d1e873ef575895e7/U--877_Wavy_Fish.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4e9y6OjdtIkkjCR6EImD54/9fa9e9b05a20a4fb6c6bddadc74c3702/U--880-WAVYFISH-087_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5NxpkLslJU3YX2DWbXRGEd/47b68d5b373ad82480d579f9c054bba3/U--875-CORORG-169_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-22T16:10:00+00:00",
       "sellingPrice": "34.90",
       "reportedTotalCost": "23.99",
       "unitSpread": "10.91",

@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:49:57+00:00",
+    "capturedAt": "2026-12-22T15:57:26+00:00",
     "sellingPrice": "39.90",
     "reportedTotalCost": "20.18",
     "unitSpread": "19.72",
@@ -72,20 +72,67 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "39.90",
     "highestPrice": "39.90",
     "lowestCost": "20.18",
     "highestCost": "20.18",
     "averageSpread": "19.72",
     "firstObservedAt": "2026-12-20T14:49:57+00:00",
-    "lastObservedAt": "2026-12-20T14:49:57+00:00"
+    "lastObservedAt": "2026-12-22T15:57:26+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-20T14:49:57+00:00",
+      "sellingPrice": "39.90",
+      "reportedTotalCost": "20.18",
+      "unitSpread": "19.72",
+      "marginPct": 49.42,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "7.37"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.05"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.22"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.18"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.12"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.24"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/ccXRJ4h1yXgMI5bmrXLWQ/9fd8ef2b97de1e28008f4b8380c928fc/W--50-SYRH-02_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/6X1ATzyvk0FTyIAOWk3vCO/7384ff203cdeffb51cedfab0b1b28b7c/W--50-SYRH-01_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2NQzqvfo9yoLN0kNgXwgaW/ad2c74078c5b490eb9d41ed8fec09c30/W--50-SYRH-04_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6ycUFumRwpR50HPfPbv897/06d7dceacb5186c33fcde4f783e3935e/W--50-SYRH-03_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-22T15:57:26+00:00",
       "sellingPrice": "39.90",
       "reportedTotalCost": "20.18",
       "unitSpread": "19.72",

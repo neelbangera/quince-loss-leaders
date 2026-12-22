@@ -26,7 +26,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:43:13+00:00",
+    "capturedAt": "2026-12-22T16:00:53+00:00",
     "sellingPrice": "39.90",
     "reportedTotalCost": "34.70",
     "unitSpread": "5.20",
@@ -74,20 +74,68 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "39.90",
     "highestPrice": "39.90",
     "lowestCost": "34.70",
     "highestCost": "34.70",
     "averageSpread": "5.20",
     "firstObservedAt": "2026-12-20T14:43:13+00:00",
-    "lastObservedAt": "2026-12-20T14:43:13+00:00"
+    "lastObservedAt": "2026-12-22T16:00:53+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-20T14:43:13+00:00",
+      "sellingPrice": "39.90",
+      "reportedTotalCost": "34.70",
+      "unitSpread": "5.20",
+      "marginPct": 13.03,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "10.05"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "8.50"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.45"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.06"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.10"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "7.54"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4UPMvCDLAKRiOG1kRIivV0/b8b74dde1d3ca2f210fde3a3eacfd73a/U--308_BNK_toddler.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2uUuvwMd1ISg0s6vBjkH0T/3705dd8dd8a136bbdf963eb3c500af52/SS24_KT_Editorial_11_2179_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/1GLefOuEciRrzeW3krv56q/cc9364791cdf971b95e153e9d11a88f9/U--308_toddler_BLK_181555.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/68QPSOpE090PlMQazzBLhG/1478db77c85575803df7bf745295658b/U--308_toddler_NVY_181555.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/1pbOxySYFDsqTLbDe9otpN/4c64dc226dd77e4699a457ae0cccfe1a/U--308_toddler_Khaki_181555.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-22T16:00:53+00:00",
       "sellingPrice": "39.90",
       "reportedTotalCost": "34.70",
       "unitSpread": "5.20",

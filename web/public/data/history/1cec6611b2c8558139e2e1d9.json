@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:34:02+00:00",
+    "capturedAt": "2026-12-22T16:08:37+00:00",
     "sellingPrice": "24.90",
     "reportedTotalCost": "18.01",
     "unitSpread": "6.89",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "24.90",
     "highestPrice": "24.90",
     "lowestCost": "18.01",
     "highestCost": "18.01",
     "averageSpread": "6.89",
     "firstObservedAt": "2026-12-20T14:34:02+00:00",
-    "lastObservedAt": "2026-12-20T14:34:02+00:00"
+    "lastObservedAt": "2026-12-22T16:08:37+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-20T14:34:02+00:00",
+      "sellingPrice": "24.90",
+      "reportedTotalCost": "18.01",
+      "unitSpread": "6.89",
+      "marginPct": 27.67,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "1.00"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.12"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.08"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.99"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.72"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.10"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6N15WwFn5clQjWRjNciRef/e0737ea3714e2ebd0ad05f4c559c1dcd/U--1956-IVO-01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/7on1VEWv1JI6pLBqbkK4tS/bcdbe05c96a41e769d625b161e95306b/U--1956-IVO-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6NibchHE7Hq6S9S4uOjAAa/d69b05270ecbb2d2e017d16c032529d7/U--1956-IVO-03_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-22T16:08:37+00:00",
       "sellingPrice": "24.90",
       "reportedTotalCost": "18.01",
       "unitSpread": "6.89",

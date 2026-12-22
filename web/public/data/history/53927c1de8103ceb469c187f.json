@@ -8,17 +8,25 @@
     "brand": "Quince",
     "department": "baby-kids",
     "departmentLabel": "Baby & Kids",
-    "category": "kids",
-    "categoryLabel": "Kids",
+    "category": "tops",
+    "categoryLabel": "Tops",
     "currency": "USD",
-    "hasExorbitantFees": false
+    "hasExorbitantFees": false,
+    "parentProductId": "5427",
+    "variantLabel": "Black / 6",
+    "variantSize": "Black",
+    "variantColor": "6",
+    "imageUrl": "https://images.quince.com/6HCoHR6h26Kk7Yl6uzqqCs/c78b31e73dffd07906e9c7658d578144/U--605-NVY_0090_EDITED_Set__1_.jpg?fm=webP&q=90&w=1600",
+    "imageUrls": [
+      "https://images.quince.com/6HCoHR6h26Kk7Yl6uzqqCs/c78b31e73dffd07906e9c7658d578144/U--605-NVY_0090_EDITED_Set__1_.jpg?fm=webP&q=90&w=1600"
+    ]
   },
   "current": {
-    "capturedAt": "2026-09-28T17:00:49+00:00",
+    "capturedAt": "2026-12-22T16:14:13+00:00",
     "sellingPrice": "59.90",
-    "reportedTotalCost": "50.72",
-    "unitSpread": "9.18",
-    "marginPct": 15.33,
+    "reportedTotalCost": "46.03",
+    "unitSpread": "13.87",
+    "marginPct": 23.16,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -40,31 +48,34 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "12.60"
+        "amount": "7.26"
       },
       {
         "label": "Credit Card Fees",
         "type": "credit_card_fees",
-        "amount": "1.62"
+        "amount": "2.27"
       },
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
         "amount": "10.37"
       }
+    ],
+    "imageUrls": [
+      "https://images.quince.com/6HCoHR6h26Kk7Yl6uzqqCs/c78b31e73dffd07906e9c7658d578144/U--605-NVY_0090_EDITED_Set__1_.jpg?fm=webP&q=90&w=1600"
     ]
   },
   "analytics": {
-    "observationCount": 31,
+    "observationCount": 32,
     "lossObservations": 0,
-    "profitObservations": 31,
+    "profitObservations": 32,
     "lowestPrice": "59.90",
     "highestPrice": "59.90",
-    "lowestCost": "50.72",
+    "lowestCost": "46.03",
     "highestCost": "50.72",
-    "averageSpread": "9.18",
+    "averageSpread": "9.33",
     "firstObservedAt": "2026-08-29T21:23:56+00:00",
-    "lastObservedAt": "2026-09-28T17:00:49+00:00"
+    "lastObservedAt": "2026-12-22T16:14:13+00:00"
   },
   "history": [
     {
@@ -1336,6 +1347,50 @@
           "type": "duties_taxes_fees",
           "amount": "10.37"
         }
+      ]
+    },
+    {
+      "capturedAt": "2026-12-22T16:14:13+00:00",
+      "sellingPrice": "59.90",
+      "reportedTotalCost": "46.03",
+      "unitSpread": "13.87",
+      "marginPct": 23.16,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "12.63"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "12.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.50"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.26"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.27"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "10.37"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6HCoHR6h26Kk7Yl6uzqqCs/c78b31e73dffd07906e9c7658d578144/U--605-NVY_0090_EDITED_Set__1_.jpg?fm=webP&q=90&w=1600"
       ]
     }
   ]

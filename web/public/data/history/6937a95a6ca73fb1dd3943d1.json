@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:51:22+00:00",
+    "capturedAt": "2026-12-22T16:11:52+00:00",
     "sellingPrice": "39.90",
     "reportedTotalCost": "25.39",
     "unitSpread": "14.51",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "39.90",
     "highestPrice": "39.90",
     "lowestCost": "25.39",
     "highestCost": "25.39",
     "averageSpread": "14.51",
     "firstObservedAt": "2026-12-20T14:51:22+00:00",
-    "lastObservedAt": "2026-12-20T14:51:22+00:00"
+    "lastObservedAt": "2026-12-22T16:11:52+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-20T14:51:22+00:00",
+      "sellingPrice": "39.90",
+      "reportedTotalCost": "25.39",
+      "unitSpread": "14.51",
+      "marginPct": 36.37,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "5.12"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.28"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.60"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "15.09"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.96"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.34"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/1qTBgiTIJnzbdBQTEhuxZX/88bc9182495ec2234f940ab5852c186e/pillow_case_Regular.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/6PMWUrTVXlnPWiwfeeR8io/b8c07bde25ea52c32b19880e1a1c7112/Regular_size_white.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-22T16:11:52+00:00",
       "sellingPrice": "39.90",
       "reportedTotalCost": "25.39",
       "unitSpread": "14.51",

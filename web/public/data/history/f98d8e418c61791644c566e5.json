@@ -26,7 +26,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-22T15:53:57+00:00",
+    "capturedAt": "2026-12-23T15:48:09+00:00",
     "sellingPrice": "50.00",
     "reportedTotalCost": "38.68",
     "unitSpread": "11.32",
@@ -74,20 +74,68 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "50.00",
     "highestPrice": "50.00",
     "lowestCost": "38.68",
     "highestCost": "38.68",
     "averageSpread": "11.32",
     "firstObservedAt": "2026-12-22T15:53:57+00:00",
-    "lastObservedAt": "2026-12-22T15:53:57+00:00"
+    "lastObservedAt": "2026-12-23T15:48:09+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-22T15:53:57+00:00",
+      "sellingPrice": "50.00",
+      "reportedTotalCost": "38.68",
+      "unitSpread": "11.32",
+      "marginPct": 22.64,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "18.68"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "4.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.33"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.24"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "5.43"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/7rSXgcC5nVEjCza5knUhJ8/43adefc3d4360747754282a550fc3ac0/OLIVER-BLACK-POLARIZED-7074.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4jKVFTBZLxtBvtdNoYzlCU/93697271a687fdaaa83881bd7c66e800/U-U-SUN-15-BGRY_1970.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/790rtXsf1erY4Gu8yHka9D/49ad45ca378c03f56dc2e3a875a36b5b/OLIVER-BLACK-POLARIZED-7078.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4FllYmc7XvPFXBbBBPBpLf/9e737435074913fb37771ccc802de5ad/U-U-SUN-15-BGRY_1990.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4iVbVSpB1nxlcBO6k00fv5/56467f05a4db96aa7a2401bd79f0bb41/OLIVER-BLACK-POLARIZED-7178.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-23T15:48:09+00:00",
       "sellingPrice": "50.00",
       "reportedTotalCost": "38.68",
       "unitSpread": "11.32",

@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:55:23+00:00",
+    "capturedAt": "2026-12-23T16:09:54+00:00",
     "sellingPrice": "29.90",
     "reportedTotalCost": "22.30",
     "unitSpread": "7.60",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "29.90",
     "highestPrice": "29.90",
     "lowestCost": "22.30",
     "highestCost": "22.30",
     "averageSpread": "7.60",
     "firstObservedAt": "2026-12-20T14:55:23+00:00",
-    "lastObservedAt": "2026-12-20T14:55:23+00:00"
+    "lastObservedAt": "2026-12-23T16:09:54+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-20T14:55:23+00:00",
+      "sellingPrice": "29.90",
+      "reportedTotalCost": "22.30",
+      "unitSpread": "7.60",
+      "marginPct": 25.42,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "7.00"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "3.14"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.31"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "8.14"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.84"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.87"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/75muhGRnZxfepLrG9eDVwq/205d0e611b0b31cb0f12530813672447/U--1311-NAVAWNS-226_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/58H8md4ca86uvts9AX5mDv/c106e40fea9f84473ab48a5959266602/U--1311-NAVAWNS-227_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-23T16:09:54+00:00",
       "sellingPrice": "29.90",
       "reportedTotalCost": "22.30",
       "unitSpread": "7.60",

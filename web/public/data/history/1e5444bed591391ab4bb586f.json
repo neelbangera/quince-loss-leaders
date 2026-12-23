@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-22T15:59:55+00:00",
+    "capturedAt": "2026-12-23T15:54:06+00:00",
     "sellingPrice": "19.90",
     "reportedTotalCost": "12.00",
     "unitSpread": "7.90",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "19.90",
     "highestPrice": "19.90",
     "lowestCost": "12.00",
     "highestCost": "12.00",
     "averageSpread": "7.90",
     "firstObservedAt": "2026-12-22T15:59:55+00:00",
-    "lastObservedAt": "2026-12-22T15:59:55+00:00"
+    "lastObservedAt": "2026-12-23T15:54:06+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-22T15:59:55+00:00",
+      "sellingPrice": "19.90",
+      "reportedTotalCost": "12.00",
+      "unitSpread": "7.90",
+      "marginPct": 39.7,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "6.19"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.90"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.61"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.30"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6V72mOXQSlWNYlwMxH2cbC/b8125ceed71d1a8e99161255ea74bf7e/U--1958-HEAGRE-01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3NYyKOjE9ai4mwL4djnSou/e717b398318969bb6fbbc95f63a3bc4d/U--1958-HEAGRE-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-23T15:54:06+00:00",
       "sellingPrice": "19.90",
       "reportedTotalCost": "12.00",
       "unitSpread": "7.90",

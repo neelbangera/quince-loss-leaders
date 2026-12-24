@@ -34,6 +34,9 @@ DEFAULT_CORS_ORIGINS = (
     "http://127.0.0.1:3000",
 )
 DEFAULT_DATABASE_PATH = Path("data/quince-us.sqlite3")
+# The most display groups one /api/rankings request returns. Callers that need
+# the whole catalog read further pages with `offset` while `hasMore` is true.
+MAX_RANKING_LIMIT = 5000
 VALID_VIEWS = {"losses", "profit", "all"}
 VALID_SORTS = {
     "name",
@@ -532,8 +535,8 @@ class RankingService:
             limit = int(_first(query, "limit", "100"))
         except ValueError:
             raise ValueError("offset and limit must be integers") from None
-        if limit < 1 or limit > 5000:
-            raise ValueError("limit must be between 1 and 5000")
+        if limit < 1 or limit > MAX_RANKING_LIMIT:
+            raise ValueError(f"limit must be between 1 and {MAX_RANKING_LIMIT}")
 
         page = matched_groups[offset : offset + limit]
         summary_groups = _group_rows(all_rows, taxonomies)

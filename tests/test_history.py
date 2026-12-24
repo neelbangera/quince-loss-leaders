@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from quince_loss_leaders.history import (
     display_name,
@@ -74,6 +75,30 @@ class HistoryExportTests(unittest.TestCase):
             self.assertEqual(rankings["schemaVersion"], 1)
             self.assertEqual(rankings["results"][0]["historyPath"], entry["historyPath"])
             self.assertEqual(rankings["latestCapturedAt"], rankings["results"][0]["capturedAt"])
+
+    def test_export_ranks_every_product_past_the_page_limit(self) -> None:
+        html = (FIXTURES / "loss-example.html").read_text(encoding="utf-8")
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            database = root / "rankings.sqlite3"
+            output = root / "public-data"
+            with Repository(database) as repository:
+                for index in range(5):
+                    observation = parse_html(html, f"item-{index}.html")
+                    observation.product_key = f"sku:ITEM-{index}"
+                    observation.variant_key = f"item-{index}"
+                    observation.canonical_url = f"https://www.quince.com/bags/item-{index}"
+                    repository.save_observation(observation)
+
+            with patch("quince_loss_leaders.api.MAX_RANKING_LIMIT", 2):
+                summary = export_static_data(database, output)
+            rankings = json.loads((output / "rankings.json").read_text(encoding="utf-8"))
+
+            keys = {result["productKey"] for result in rankings["results"]}
+            self.assertEqual(keys, {f"sku:ITEM-{index}" for index in range(5)})
+            self.assertEqual(len(rankings["results"]), rankings["total"])
+            self.assertFalse(rankings["hasMore"])
+            self.assertEqual(summary.ranking_count, 5)
 
     def test_export_merge_keeps_existing_history_and_deduplicates_reruns(self) -> None:
         html = (FIXTURES / "loss-example.html").read_text(encoding="utf-8")

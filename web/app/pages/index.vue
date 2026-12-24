@@ -71,11 +71,22 @@ watch([view, department, category, search, scope, sort, displayMode, pageSize, c
 // filter, search and sort after that is local, so API and static mode share
 // one set of semantics and nothing refetches on a keystroke.
 const { apiBase, staticDataBase, staticMode, fetchJson } = useDataSource();
+async function fetchApiCatalog(): Promise<RankingResponse> {
+  const page = (offset: number) =>
+    fetchJson<RankingResponse>(`${apiBase}/api/rankings`, { view: "all", limit: "5000", offset: String(offset) });
+  const catalog = await page(0);
+  while (catalog.hasMore) {
+    const next = await page(catalog.results.length);
+    catalog.results.push(...next.results);
+    catalog.hasMore = next.hasMore && next.results.length > 0;
+  }
+  return catalog;
+}
 const { data, pending, error, refresh } = useAsyncData<RankingResponse>(
   "catalog",
   () => staticMode
     ? fetchJson<RankingResponse>(`${staticDataBase}/rankings.json`)
-    : fetchJson<RankingResponse>(`${apiBase}/api/rankings`, { view: "all", limit: "5000" }),
+    : fetchApiCatalog(),
   { server: false, default: emptyResponse },
 );
 

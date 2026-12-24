@@ -297,9 +297,10 @@ dashboard result for an audited, fully durable dataset.
 - API and static mode must implement the same search, view, filter, summary,
   grouping, and classification semantics. Shared fixtures should exercise both
   paths, including nested variant search.
-- The result cap must be visible. If the API or static export returns at most
-  5,000 groups, expose returned/total/`hasMore` state and warn when the catalog
-  is truncated. “All” must not imply complete coverage when it is capped.
+- One API response holds at most `MAX_RANKING_LIMIT` (5,000) groups. Anything
+  that needs the whole catalog, such as the static export and the dashboard,
+  must read further pages until `hasMore` is false. “All” must never be cut
+  short without saying so.
 - Ranking order must be deterministic. Add a stable secondary key after every
   sortable metric so equal values do not move between pages or create noisy
   generated diffs. Document whether summaries count groups or variants and how

@@ -484,15 +484,24 @@ def export_static_data(
 
     # Keep the API import local: the API reuses the history serializer above,
     # while this function is also the entry point for the standalone exporter.
-    from .api import RankingService
+    from .api import MAX_RANKING_LIMIT, RankingService
 
     query = {
         "view": ["all"],
-        "limit": ["5000"],
+        "limit": [str(MAX_RANKING_LIMIT)],
     }
     if include_partial:
         query["include_partial"] = ["true"]
-    rankings = RankingService(database_path).get_rankings(query)
+    # The static dashboard loads this one file as the whole catalog, so every
+    # page is read, however many the API's page limit splits it into.
+    service = RankingService(database_path)
+    rankings = service.get_rankings(query)
+    results = rankings["results"]
+    while rankings["hasMore"]:
+        page = service.get_rankings({**query, "offset": [str(len(results))]})
+        results.extend(page["results"])
+        rankings["hasMore"] = page["hasMore"]
+    rankings["limit"] = max(rankings["limit"], len(results))
     rankings_payload = {
         "schemaVersion": HISTORY_SCHEMA_VERSION,
         **rankings,

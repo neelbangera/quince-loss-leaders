@@ -109,8 +109,8 @@ Known gaps:
 
 ## Frontend contracts
 
-- Load the catalog once per visit (`/api/rankings?view=all&limit=5000`, or
-  `rankings.json` in static mode). Views, filters, search, sort, page size and
+- Load the whole catalog once per visit (every page of
+  `/api/rankings?view=all&limit=5000`, or `rankings.json` in static mode). Views, filters, search, sort, page size and
   page are all local operations and must not refetch it.
 - Keep display groups separate from variant identity. A grouped row may show
   ranges and labels, but detail/history requests must carry the selected

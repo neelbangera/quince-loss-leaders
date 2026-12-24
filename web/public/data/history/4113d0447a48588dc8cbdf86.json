@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-23T16:06:50+00:00",
+    "capturedAt": "2026-12-24T16:04:38+00:00",
     "sellingPrice": "7.50",
     "reportedTotalCost": "7.07",
     "unitSpread": "0.43",
@@ -72,16 +72,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 7,
+    "observationCount": 8,
     "lossObservations": 0,
-    "profitObservations": 7,
+    "profitObservations": 8,
     "lowestPrice": "7.50",
     "highestPrice": "7.50",
     "lowestCost": "7.07",
     "highestCost": "7.07",
     "averageSpread": "0.43",
     "firstObservedAt": "2026-12-16T19:17:37+00:00",
-    "lastObservedAt": "2026-12-23T16:06:50+00:00"
+    "lastObservedAt": "2026-12-24T16:04:38+00:00"
   },
   "history": [
     {
@@ -368,6 +368,53 @@
     },
     {
       "capturedAt": "2026-12-23T16:06:50+00:00",
+      "sellingPrice": "7.50",
+      "reportedTotalCost": "7.07",
+      "unitSpread": "0.43",
+      "marginPct": 5.73,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "0.21"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.36"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.05"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "5.72"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.41"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.32"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/3WjyIZ5C3NugNEp3XPxTTB/8c32f6fcbbe9eef81b97be5c30043baa/W--231-BLK_0288.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4PjhOqSgF4ifSGf1Fq0m2m/4be7c1a637e3730455e5301b9e0d5d2c/W--231-BLK_0288_copy.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3BAdSqz0msFCzFQi82Q3O7/47385ed4e3dd094a321db76847bfd6d7/W--231-BLK_0294.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2GLdhdJNFzccIhMOYsEPCo/fafeab57654d69cf4ffafe8b65f12591/W--231-BLK_0285.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-24T16:04:38+00:00",
       "sellingPrice": "7.50",
       "reportedTotalCost": "7.07",
       "unitSpread": "0.43",

@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-22T16:16:11+00:00",
+    "capturedAt": "2026-12-24T15:45:02+00:00",
     "sellingPrice": "17.90",
     "reportedTotalCost": "11.34",
     "unitSpread": "6.56",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "17.90",
     "highestPrice": "17.90",
     "lowestCost": "11.34",
     "highestCost": "11.34",
     "averageSpread": "6.56",
     "firstObservedAt": "2026-12-22T16:16:11+00:00",
-    "lastObservedAt": "2026-12-22T16:16:11+00:00"
+    "lastObservedAt": "2026-12-24T15:45:02+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-22T16:16:11+00:00",
+      "sellingPrice": "17.90",
+      "reportedTotalCost": "11.34",
+      "unitSpread": "6.56",
+      "marginPct": 36.65,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "2.26"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.25"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.33"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "5.60"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.56"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.34"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/5H6BpxasoQmATf1pfJMemN/3e354b4168af6bbe4c17aa384ea23a9a/U-635-WILDRE-29916_EDITED_1.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1nqVgA7Qk2mnMDf8lAHGTi/054208dda3b03301b450627fc1bdbf18/U-635-WILDRE-29916_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/141EfQof8CXanTR0lLbNFm/ed98b5e6d2133b42d76d5dd9cc50753a/U-635-WILDRE-29992_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-24T15:45:02+00:00",
       "sellingPrice": "17.90",
       "reportedTotalCost": "11.34",
       "unitSpread": "6.56",

@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-23T16:10:08+00:00",
+    "capturedAt": "2026-12-24T15:53:15+00:00",
     "sellingPrice": "59.90",
     "reportedTotalCost": "46.48",
     "unitSpread": "13.42",
@@ -72,20 +72,67 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "59.90",
     "highestPrice": "59.90",
     "lowestCost": "46.48",
     "highestCost": "46.48",
     "averageSpread": "13.42",
     "firstObservedAt": "2026-12-23T16:10:08+00:00",
-    "lastObservedAt": "2026-12-23T16:10:08+00:00"
+    "lastObservedAt": "2026-12-24T15:53:15+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-23T16:10:08+00:00",
+      "sellingPrice": "59.90",
+      "reportedTotalCost": "46.48",
+      "unitSpread": "13.42",
+      "marginPct": 22.4,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "15.45"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "9.55"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.01"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "12.38"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.24"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "5.85"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/3uVZ8vyCJlSc2F3wYRxQMe/5aa94c4bc3e26b5e0786c76a20962eb9/W--180-CGN_0298_EDITED_copy.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2dK6S9Rrtp5NkQJttCVdzl/9651682ab2f9e3fa716ea9e742c01cfa/Resort_Editorial_08-8700_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/60H179fyg5vYNSuDU90Vuu/409e8d75b422f89f07f8348b4fa4e633/W--180-COGN_0250_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3reKVc1G9QMPFu426n6nJV/fd1eec2071db885279478df6555c3e5b/W--180-COGN_0274_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-24T15:53:15+00:00",
       "sellingPrice": "59.90",
       "reportedTotalCost": "46.48",
       "unitSpread": "13.42",

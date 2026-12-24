@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-23T16:06:45+00:00",
+    "capturedAt": "2026-12-24T16:05:56+00:00",
     "sellingPrice": "29.90",
     "reportedTotalCost": "31.31",
     "unitSpread": "-1.41",
@@ -68,8 +68,8 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
-    "lossObservations": 1,
+    "observationCount": 2,
+    "lossObservations": 2,
     "profitObservations": 0,
     "lowestPrice": "29.90",
     "highestPrice": "29.90",
@@ -77,11 +77,56 @@
     "highestCost": "31.31",
     "averageSpread": "-1.41",
     "firstObservedAt": "2026-12-23T16:06:45+00:00",
-    "lastObservedAt": "2026-12-23T16:06:45+00:00"
+    "lastObservedAt": "2026-12-24T16:05:56+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-23T16:06:45+00:00",
+      "sellingPrice": "29.90",
+      "reportedTotalCost": "31.31",
+      "unitSpread": "-1.41",
+      "marginPct": -4.72,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "4.65"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "7.05"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "12.73"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.80"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "5.78"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6tALzkTUXDI1WWMnCVgZCO/13c7d81955aadf4527d7ec847eca9ba2/U-692_Navy_20250117_Quince0030_1_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/7zYsvrWoQnp9YKV7Oo3ATv/a91d1293c6e8140173f3e8397e312418/U-692_Navy_20250117_Quince0034_1_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-24T16:05:56+00:00",
       "sellingPrice": "29.90",
       "reportedTotalCost": "31.31",
       "unitSpread": "-1.41",

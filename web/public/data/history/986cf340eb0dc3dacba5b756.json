@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-23T16:02:39+00:00",
+    "capturedAt": "2026-12-24T15:48:00+00:00",
     "sellingPrice": "24.90",
     "reportedTotalCost": "21.99",
     "unitSpread": "2.91",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "24.90",
     "highestPrice": "24.90",
     "lowestCost": "21.99",
     "highestCost": "21.99",
     "averageSpread": "2.91",
     "firstObservedAt": "2026-12-23T16:02:39+00:00",
-    "lastObservedAt": "2026-12-23T16:02:39+00:00"
+    "lastObservedAt": "2026-12-24T15:48:00+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-23T16:02:39+00:00",
+      "sellingPrice": "24.90",
+      "reportedTotalCost": "21.99",
+      "unitSpread": "2.91",
+      "marginPct": 11.69,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "3.45"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.66"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.40"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "6.79"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.74"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "4.95"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/VQlo7Eru6N5f1TqHjzwQu/89f4c05708d3c2d40660d46f96ae86e5/U--386-CHOL_180641.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3ZMZW44BPGMHgv35o1wPw/23dc13d53dad1e0efde167a8bfcc9965/U--386-CHOL_OLIV.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-24T15:48:00+00:00",
       "sellingPrice": "24.90",
       "reportedTotalCost": "21.99",
       "unitSpread": "2.91",

@@ -29,11 +29,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-10-26T15:23:00+00:00",
+    "capturedAt": "2026-12-24T15:59:27+00:00",
     "sellingPrice": "60.00",
-    "reportedTotalCost": "23.51",
-    "unitSpread": "36.49",
-    "marginPct": 60.82,
+    "reportedTotalCost": "23.41",
+    "unitSpread": "36.59",
+    "marginPct": 60.98,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -55,7 +55,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "3.94"
+        "amount": "3.84"
       },
       {
         "label": "Credit Card Fees",
@@ -80,16 +80,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "60.00",
     "highestPrice": "60.00",
-    "lowestCost": "23.51",
+    "lowestCost": "23.41",
     "highestCost": "23.51",
-    "averageSpread": "36.49",
+    "averageSpread": "36.54",
     "firstObservedAt": "2026-10-26T15:23:00+00:00",
-    "lastObservedAt": "2026-10-26T15:23:00+00:00"
+    "lastObservedAt": "2026-12-24T15:59:27+00:00"
   },
   "history": [
     {
@@ -120,6 +120,57 @@
           "label": "Freight & Handling",
           "type": "freight_handling",
           "amount": "3.94"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.18"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.70"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4ayztgLSGDxh0YoefoKF5z/ed6a752f727bd3a03f435686ba3c35e5/W-DRS-147-WHT_0806_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1fpojwCwIgmBR5ClB8jdoh/09c2c770c7b515fccb59c88c6a21eb5b/Resort_Editorial_10-8864_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6NrVlKGodLwYFmzu3k564H/502335a88e7ca822c677c7ce7800871d/W-DRS-147-WHT_0863_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/77C3GEJkHYTfAp81v5ajWx/f2d33f3212d56fa5ea941eb9accd3445/W-DRS-147-WHT_0819_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3pmjWvK7oGRpxoGR7OO0O5/b1c5bcd2bf9b1f084daf13bc5a73c394/W-DRS-147-WHT_0852_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2WhwPnPNGqwg05s7AkS3FX/909c6d51aebdee5fba8545988e1be641/W-DRS-147-WHT_0841_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/78UqMgmlRmSWWjqMBR0VDd/fa4dfc6ed96bc935d601e6a91d47fe0f/W-DRS-147-WHT_0836_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/EGv5ISwpXycaMNW8Xx4L2/867a05e009c79d5951e2d9925b97a746/Women-s_100-_Organic_Cotton_Gauze_Smocked_Sleeveless_Maxi_Dress.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-24T15:59:27+00:00",
+      "sellingPrice": "60.00",
+      "reportedTotalCost": "23.41",
+      "unitSpread": "36.59",
+      "marginPct": 60.98,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "9.41"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "4.98"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.84"
         },
         {
           "label": "Credit Card Fees",

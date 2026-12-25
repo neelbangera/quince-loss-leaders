@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-24T15:51:39+00:00",
+    "capturedAt": "2026-12-25T15:55:35+00:00",
     "sellingPrice": "39.90",
     "reportedTotalCost": "24.31",
     "unitSpread": "15.59",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "39.90",
     "highestPrice": "39.90",
     "lowestCost": "24.31",
     "highestCost": "24.31",
     "averageSpread": "15.59",
     "firstObservedAt": "2026-12-24T15:51:39+00:00",
-    "lastObservedAt": "2026-12-24T15:51:39+00:00"
+    "lastObservedAt": "2026-12-25T15:55:35+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-24T15:51:39+00:00",
+      "sellingPrice": "39.90",
+      "reportedTotalCost": "24.31",
+      "unitSpread": "15.59",
+      "marginPct": 39.07,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "6.25"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "2.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.50"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "12.34"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.09"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.13"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2ZWUVge8rZcZQ7FDO8Tnrn/5b5cac56932232b9650cad75e0a44bc4/U-BED-271-WHT__1_.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4cmIwTVINbSIAueaqrxs0n/a74ea673ce98af0a36a0f15bc9e39c9f/LinenBambooDuvet_White_153.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/r8sTHKTiki480BoKNInuv/c922d80ecdbc6995eddd6fe2ec93c047/LinenBambooDuvet_White12.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-25T15:55:35+00:00",
       "sellingPrice": "39.90",
       "reportedTotalCost": "24.31",
       "unitSpread": "15.59",

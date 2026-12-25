@@ -23,18 +23,18 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-16T19:09:08+00:00",
+    "capturedAt": "2026-12-25T15:59:38+00:00",
     "sellingPrice": "19.90",
-    "reportedTotalCost": "10.76",
-    "unitSpread": "9.14",
-    "marginPct": 45.93,
+    "reportedTotalCost": "6.59",
+    "unitSpread": "13.31",
+    "marginPct": 66.88,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
       {
         "label": "Materials",
         "type": "materials",
-        "amount": "4.60"
+        "amount": "4.55"
       },
       {
         "label": "Crafting Cost",
@@ -49,7 +49,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "4.56"
+        "amount": "0.00"
       },
       {
         "label": "Credit Card Fees",
@@ -59,7 +59,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "0.99"
+        "amount": "1.43"
       }
     ],
     "imageUrls": [
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 68,
+    "observationCount": 69,
     "lossObservations": 0,
-    "profitObservations": 68,
+    "profitObservations": 69,
     "lowestPrice": "19.90",
     "highestPrice": "19.90",
-    "lowestCost": "10.60",
+    "lowestCost": "6.59",
     "highestCost": "15.23",
-    "averageSpread": "7.77",
+    "averageSpread": "7.85",
     "firstObservedAt": "2026-09-11T12:54:34+00:00",
-    "lastObservedAt": "2026-12-16T19:09:08+00:00"
+    "lastObservedAt": "2026-12-25T15:59:38+00:00"
   },
   "history": [
     {
@@ -3029,6 +3029,51 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "0.99"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6sRs1jfJUJsylfBUx2OOZY/e8acbb19c233fe95d90f26d4d59d17dd/U--918_AQUADAISY-1281_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4904wxWKXscEYWnMuFAlKi/a25dc0cccd272a52beeb8b7d92c00d28/U--918_AQUADAISY_DETAIL-1208_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-25T15:59:38+00:00",
+      "sellingPrice": "19.90",
+      "reportedTotalCost": "6.59",
+      "unitSpread": "13.31",
+      "marginPct": 66.88,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "4.55"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "0.00"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.61"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.43"
         }
       ],
       "imageUrls": [

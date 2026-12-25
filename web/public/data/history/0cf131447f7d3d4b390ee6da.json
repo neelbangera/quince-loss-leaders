@@ -25,11 +25,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-24T15:58:38+00:00",
+    "capturedAt": "2026-12-25T16:03:07+00:00",
     "sellingPrice": "88.00",
-    "reportedTotalCost": "36.46",
-    "unitSpread": "51.54",
-    "marginPct": 58.57,
+    "reportedTotalCost": "35.39",
+    "unitSpread": "52.61",
+    "marginPct": 59.78,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -51,7 +51,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "0.00"
+        "amount": "3.67"
       },
       {
         "label": "Credit Card Fees",
@@ -61,7 +61,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "6.91"
+        "amount": "2.17"
       }
     ],
     "imageUrls": [
@@ -72,16 +72,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 116,
+    "observationCount": 117,
     "lossObservations": 0,
-    "profitObservations": 116,
+    "profitObservations": 117,
     "lowestPrice": "88.00",
     "highestPrice": "88.00",
     "lowestCost": "33.72",
     "highestCost": "38.16",
-    "averageSpread": "51.65",
+    "averageSpread": "51.66",
     "firstObservedAt": "2026-08-29T21:11:33+00:00",
-    "lastObservedAt": "2026-12-24T15:58:38+00:00"
+    "lastObservedAt": "2026-12-25T16:03:07+00:00"
   },
   "history": [
     {
@@ -5236,6 +5236,53 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "6.91"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/24rS5tNw2yNH44HHBMTzLs/cb65c7fa54c9c3ca544378dc1df056f0/W-EARR-196_0115_EDITED_GC.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/71l6tAHsHN0nTNGR57tjvH/c0eaf768972dd0d29a822596f0884df1/W-EARR-196-GV_1786_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/XMHUV4xqDzsMlGs6y0x8b/cc446f1618a5daa28b9ec50689dbaa70/cover__1_.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2zHZsUL5WxZyNOKBYo9BIU/e71a9975210f82c114b44cea5b283998/W-EARR-196-GV_1785_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-25T16:03:07+00:00",
+      "sellingPrice": "88.00",
+      "reportedTotalCost": "35.39",
+      "unitSpread": "52.61",
+      "marginPct": 59.78,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "22.81"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "4.20"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.10"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.67"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.44"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.17"
         }
       ],
       "imageUrls": [

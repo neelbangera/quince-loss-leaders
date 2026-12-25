@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-24T15:53:01+00:00",
+    "capturedAt": "2026-12-25T15:57:33+00:00",
     "sellingPrice": "12.00",
     "reportedTotalCost": "6.69",
     "unitSpread": "5.31",
@@ -72,20 +72,67 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "12.00",
     "highestPrice": "12.00",
     "lowestCost": "6.69",
     "highestCost": "6.69",
     "averageSpread": "5.31",
     "firstObservedAt": "2026-12-24T15:53:01+00:00",
-    "lastObservedAt": "2026-12-24T15:53:01+00:00"
+    "lastObservedAt": "2026-12-25T15:57:33+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-24T15:53:01+00:00",
+      "sellingPrice": "12.00",
+      "reportedTotalCost": "6.69",
+      "unitSpread": "5.31",
+      "marginPct": 44.25,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "0.87"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.68"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.10"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.88"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.44"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "0.72"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4bibt8lkbjvDoYq2LeSdOb/b7c630c7715fcc851b1234e70184b61c/U--1449_HEAGRE_32932_EDITED_2.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1YUcD9tG3gzcdUZLOmbRA3/246dcb5871afcf97e09a030abbd8fc24/Recycled_Nylon_Compression_Sock_Heather_Grey_Monette_Moio_4x5.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6N9vNwN0m1qqQFlDGGbsh5/39a50a2c299a9f34922c1722471196a4/U--1449-HEAGRE-01_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4ju9Q0Ilh85GRy0l2FwaMG/313fbadfc6856ff6d9c7793fdc67b9b0/U--1449-HEAGRE-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-25T15:57:33+00:00",
       "sellingPrice": "12.00",
       "reportedTotalCost": "6.69",
       "unitSpread": "5.31",

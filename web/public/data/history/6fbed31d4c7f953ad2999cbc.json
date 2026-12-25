@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-24T15:59:16+00:00",
+    "capturedAt": "2026-12-25T15:59:59+00:00",
     "sellingPrice": "24.90",
     "reportedTotalCost": "23.71",
     "unitSpread": "1.19",
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 3,
+    "observationCount": 4,
     "lossObservations": 0,
-    "profitObservations": 3,
+    "profitObservations": 4,
     "lowestPrice": "24.90",
     "highestPrice": "24.90",
     "lowestCost": "23.71",
     "highestCost": "23.71",
     "averageSpread": "1.19",
     "firstObservedAt": "2026-12-20T14:43:40+00:00",
-    "lastObservedAt": "2026-12-24T15:59:16+00:00"
+    "lastObservedAt": "2026-12-25T15:59:59+00:00"
   },
   "history": [
     {
@@ -172,6 +172,51 @@
     },
     {
       "capturedAt": "2026-12-24T15:59:16+00:00",
+      "sellingPrice": "24.90",
+      "reportedTotalCost": "23.71",
+      "unitSpread": "1.19",
+      "marginPct": 4.78,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "3.89"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.81"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "9.37"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.74"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.60"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4jbWIgShJ2Y9R89WrvGEMT/9619b12d4bf28e16c92b5e3c0732101e/U-688_Dusty_Rose_20250117_Quince0044_1_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/58GdIfkTpqiyVHm1urtsbt/7a883c64dd2aa5a916662c3466f0a966/U-688_Dusty_Pink_20250117_Quince0047_1_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-25T15:59:59+00:00",
       "sellingPrice": "24.90",
       "reportedTotalCost": "23.71",
       "unitSpread": "1.19",

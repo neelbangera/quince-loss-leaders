@@ -25,11 +25,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-24T15:53:46+00:00",
+    "capturedAt": "2026-12-25T15:51:11+00:00",
     "sellingPrice": "498.00",
-    "reportedTotalCost": "210.73",
-    "unitSpread": "287.27",
-    "marginPct": 57.68,
+    "reportedTotalCost": "252.44",
+    "unitSpread": "245.56",
+    "marginPct": 49.31,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -51,7 +51,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "0.00"
+        "amount": "26.13"
       },
       {
         "label": "Credit Card Fees",
@@ -61,7 +61,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "0.00"
+        "amount": "15.58"
       }
     ],
     "imageUrls": [
@@ -72,16 +72,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 40,
+    "observationCount": 41,
     "lossObservations": 0,
-    "profitObservations": 40,
+    "profitObservations": 41,
     "lowestPrice": "498.00",
     "highestPrice": "498.00",
     "lowestCost": "210.73",
     "highestCost": "280.39",
-    "averageSpread": "234.95",
+    "averageSpread": "235.20",
     "firstObservedAt": "2026-09-23T13:47:33+00:00",
-    "lastObservedAt": "2026-12-24T15:53:46+00:00"
+    "lastObservedAt": "2026-12-25T15:51:11+00:00"
   },
   "history": [
     {
@@ -1889,6 +1889,53 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "0.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/7rhu4miJu1qNRC5YRCi2ro/568eabf12d5565c0d544edf18a998cb0/RNG-222-EMRLD--049_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/MVzXz4rHrrl4u2tSW9QCt/f90c714484d4dfd0d1816e759c8a94f8/RNG-222-EMRLD-2219_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/1o5wECqCe39Xa8ZnXovJ0a/aae452c6862c31b707989e9ee6a4a5b8/RNG-222-EMERLD-411_EDITED_YG.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5kzzuOmVEQfvE5zAYgMryt/af5b9d267001667cba70114f8083a54d/RNG-222-EMRLD-2235_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-25T15:51:11+00:00",
+      "sellingPrice": "498.00",
+      "reportedTotalCost": "252.44",
+      "unitSpread": "245.56",
+      "marginPct": 49.31,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "162.45"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "33.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "26.13"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "12.98"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "15.58"
         }
       ],
       "imageUrls": [

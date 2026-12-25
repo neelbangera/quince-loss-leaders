@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-24T15:53:37+00:00",
+    "capturedAt": "2026-12-25T16:04:01+00:00",
     "sellingPrice": "94.90",
     "reportedTotalCost": "70.75",
     "unitSpread": "24.15",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "94.90",
     "highestPrice": "94.90",
     "lowestCost": "70.75",
     "highestCost": "70.75",
     "averageSpread": "24.15",
     "firstObservedAt": "2026-12-24T15:53:37+00:00",
-    "lastObservedAt": "2026-12-24T15:53:37+00:00"
+    "lastObservedAt": "2026-12-25T16:04:01+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-24T15:53:37+00:00",
+      "sellingPrice": "94.90",
+      "reportedTotalCost": "70.75",
+      "unitSpread": "24.15",
+      "marginPct": 25.45,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "34.76"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.49"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.11"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.47"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.25"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "22.67"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6Hkls2Jazn1PJGDrj6pZr2/a07d2d3fa9a0ea22c023384dd99a33c6/hooded_towel_1_LTGRT.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4gMQWikG0STpdfVEKvctXu/5245887f137eba469b6c18e1e89e2cef/hooded_towel_LG__.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-25T16:04:01+00:00",
       "sellingPrice": "94.90",
       "reportedTotalCost": "70.75",
       "unitSpread": "24.15",

@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-25T15:58:00+00:00",
+    "capturedAt": "2026-12-26T15:09:03+00:00",
     "sellingPrice": "19.90",
     "reportedTotalCost": "12.90",
     "unitSpread": "7.00",
@@ -68,16 +68,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 5,
+    "observationCount": 6,
     "lossObservations": 0,
-    "profitObservations": 5,
+    "profitObservations": 6,
     "lowestPrice": "19.90",
     "highestPrice": "19.90",
     "lowestCost": "12.65",
     "highestCost": "12.90",
-    "averageSpread": "7.15",
+    "averageSpread": "7.13",
     "firstObservedAt": "2026-12-20T14:52:07+00:00",
-    "lastObservedAt": "2026-12-25T15:58:00+00:00"
+    "lastObservedAt": "2026-12-26T15:09:03+00:00"
   },
   "history": [
     {
@@ -262,6 +262,51 @@
     },
     {
       "capturedAt": "2026-12-25T15:58:00+00:00",
+      "sellingPrice": "19.90",
+      "reportedTotalCost": "12.90",
+      "unitSpread": "7.00",
+      "marginPct": 35.18,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "4.60"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "6.50"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.58"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.22"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/2aPHwRr8Ehp7au3x9qpYm7/6e9a8f5a360646023479652d3d553bcd/U--983-PPOPFLRL-087_CROPPED_Toddler.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3RiSmrnj2hdOOZeYRULqRz/6a2289072619944f415755351b64185f/U--983-PPOPFLRL-088_CROPPED.jpg?w=200&q=50&h=251&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T15:09:03+00:00",
       "sellingPrice": "19.90",
       "reportedTotalCost": "12.90",
       "unitSpread": "7.00",

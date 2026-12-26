@@ -29,11 +29,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-20T14:41:19+00:00",
+    "capturedAt": "2026-12-26T14:56:19+00:00",
     "sellingPrice": "84.00",
-    "reportedTotalCost": "39.45",
-    "unitSpread": "44.55",
-    "marginPct": 53.04,
+    "reportedTotalCost": "39.40",
+    "unitSpread": "44.60",
+    "marginPct": 53.1,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -55,12 +55,12 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "7.62"
+        "amount": "7.90"
       },
       {
         "label": "Credit Card Fees",
         "type": "credit_card_fees",
-        "amount": "3.34"
+        "amount": "3.01"
       },
       {
         "label": "Duties, Taxes, And Fees",
@@ -80,16 +80,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 9,
+    "observationCount": 10,
     "lossObservations": 0,
-    "profitObservations": 9,
+    "profitObservations": 10,
     "lowestPrice": "84.00",
     "highestPrice": "84.00",
     "lowestCost": "31.83",
     "highestCost": "39.45",
-    "averageSpread": "46.38",
+    "averageSpread": "46.20",
     "firstObservedAt": "2026-10-13T19:24:12+00:00",
-    "lastObservedAt": "2026-12-20T14:41:19+00:00"
+    "lastObservedAt": "2026-12-26T14:56:19+00:00"
   },
   "history": [
     {
@@ -533,6 +533,57 @@
           "label": "Credit Card Fees",
           "type": "credit_card_fees",
           "amount": "3.34"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "4.12"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4hxyspHNiGInZrsfMVkvsT/0d0e033946fb31279e7983ffcf15bf89/W-DRS-114-FLAX-01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2XHni5MiUL7pfxaytzipuW/7cb656cb84b32f592a73809c7e0122bc/In_Studio_Linen_Editorial_06-1276_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5kYYpNPYk4v1y0dALWpZtu/c393e503e50df78ab42f19cc14539a9c/In_Studio_Linen_Editorial_06-1281_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2tZtQ69ypco4vVB9EEJpgb/49cbc2dc2f28ea0cee1871338fe58364/W-DRS-114-FLAX-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5BUYWU1izrpKeEdkI1ea1E/8b06f1372a90316930b39f1a684da0b9/W-DRS-114-FLAX-03_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/7xOhf2B0tvo0fXvkzaGy7n/9af8645e3027613e05e53d390db6b57a/W-DRS-114-FLAX-04_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6hGJ7thWLzbpaCLwZoLOXL/33bbfeb2a9a7ce81852765d16eb13b16/W-DRS-114-FLAX-05_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/AENTc6IMz3zuZWYtB2ieC/acc372333ec3f5f1c08316b5f0f908cf/W-DRS-114-FLAX-06_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T14:56:19+00:00",
+      "sellingPrice": "84.00",
+      "reportedTotalCost": "39.40",
+      "unitSpread": "44.60",
+      "marginPct": 53.1,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "12.87"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "10.50"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.90"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "3.01"
         },
         {
           "label": "Duties, Taxes, And Fees",

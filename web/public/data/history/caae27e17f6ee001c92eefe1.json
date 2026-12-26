@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-25T16:01:41+00:00",
+    "capturedAt": "2026-12-26T15:12:42+00:00",
     "sellingPrice": "24.90",
     "reportedTotalCost": "18.01",
     "unitSpread": "6.89",
@@ -70,16 +70,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 5,
+    "observationCount": 6,
     "lossObservations": 0,
-    "profitObservations": 5,
+    "profitObservations": 6,
     "lowestPrice": "24.90",
     "highestPrice": "24.90",
     "lowestCost": "18.01",
     "highestCost": "18.01",
     "averageSpread": "6.89",
     "firstObservedAt": "2026-12-20T14:43:34+00:00",
-    "lastObservedAt": "2026-12-25T16:01:41+00:00"
+    "lastObservedAt": "2026-12-26T15:12:42+00:00"
   },
   "history": [
     {
@@ -268,6 +268,52 @@
     },
     {
       "capturedAt": "2026-12-25T16:01:41+00:00",
+      "sellingPrice": "24.90",
+      "reportedTotalCost": "18.01",
+      "unitSpread": "6.89",
+      "marginPct": 27.67,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "1.00"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.12"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.08"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.99"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.72"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.10"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/1d9mCecyyrBLg99qha7HRt/1d44c786fafe897ae6e9e8d744094db2/U-KBT--2049-GREY-01_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1LVJiXb1qUh6FgYWTagTiP/9d04291fb6c1ab16f4190f065b96e32c/U-KBT--2049-GREY-02_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/xJSALVhJLIQtwQIblZhfC/f6e87531bc51b9bb4f76e65d68df4001/U-KBT--2049-GREY-03_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T15:12:42+00:00",
       "sellingPrice": "24.90",
       "reportedTotalCost": "18.01",
       "unitSpread": "6.89",

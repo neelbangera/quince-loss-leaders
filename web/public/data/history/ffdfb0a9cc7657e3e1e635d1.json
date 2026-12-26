@@ -26,7 +26,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-25T15:54:05+00:00",
+    "capturedAt": "2026-12-26T15:05:00+00:00",
     "sellingPrice": "44.90",
     "reportedTotalCost": "34.56",
     "unitSpread": "10.34",
@@ -74,16 +74,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 3,
+    "observationCount": 4,
     "lossObservations": 0,
-    "profitObservations": 3,
+    "profitObservations": 4,
     "lowestPrice": "44.90",
     "highestPrice": "44.90",
     "lowestCost": "34.56",
     "highestCost": "34.56",
     "averageSpread": "10.34",
     "firstObservedAt": "2026-12-23T15:59:56+00:00",
-    "lastObservedAt": "2026-12-25T15:54:05+00:00"
+    "lastObservedAt": "2026-12-26T15:05:00+00:00"
   },
   "history": [
     {
@@ -184,6 +184,54 @@
     },
     {
       "capturedAt": "2026-12-25T15:54:05+00:00",
+      "sellingPrice": "44.90",
+      "reportedTotalCost": "34.56",
+      "unitSpread": "10.34",
+      "marginPct": 23.03,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "11.30"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "7.24"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.60"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.54"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.20"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "6.68"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/5VyZqqalDan9YmZ4AB5oy7/abb6a46abf380c2d94bf237807a5ea77/U--169-PL.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/24lMDFJi93ldugBLtXgeN7/e265025b1ce33aa7e311e5ecbcb6f4fe/U--169-todd-Poppy_184305.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/rmCQsGWoLT6Fpp7HNfvwC/5bf1376b7b7c46f886cdd55e8bca2c7f/U--169-todd-Unicorns_184323.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/49c6AcyXcuFtC73wPNrww8/ce1aca5b99571fe2ecdc4acf1310c274/U--169-todd-Navy_184340.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5U7bhQ1iPTZMEQfoyu4lah/7820f93128337026b5d0f470b7103e5a/U--169-todd-Pink_184379.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T15:05:00+00:00",
       "sellingPrice": "44.90",
       "reportedTotalCost": "34.56",
       "unitSpread": "10.34",

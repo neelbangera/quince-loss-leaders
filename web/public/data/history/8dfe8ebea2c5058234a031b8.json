@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-25T16:05:12+00:00",
+    "capturedAt": "2026-12-26T15:16:12+00:00",
     "sellingPrice": "50.00",
     "reportedTotalCost": "26.92",
     "unitSpread": "23.08",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "50.00",
     "highestPrice": "50.00",
     "lowestCost": "26.92",
     "highestCost": "26.92",
     "averageSpread": "23.08",
     "firstObservedAt": "2026-12-25T16:05:12+00:00",
-    "lastObservedAt": "2026-12-25T16:05:12+00:00"
+    "lastObservedAt": "2026-12-26T15:16:12+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-25T16:05:12+00:00",
+      "sellingPrice": "50.00",
+      "reportedTotalCost": "26.92",
+      "unitSpread": "23.08",
+      "marginPct": 46.16,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "9.91"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "4.67"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "1.31"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "4.91"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.35"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "4.77"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4ezNR2hX0HXsfszZhdLBLk/26a394304613e3b57abbc779ac4d2939/W-BLT-1-BTSNAKE-0224_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/70wxFPq0HtFYKvfjeWA4Um/e164990960744b192e2177a6206036f4/W-BLT-1-BTSNAKE-0232_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3iB2xQVdz6ki4GNBl4cq73/6e1f9c61539e140631b40404a1ac2f2c/W-BLT-1-BTSNAKE-0208_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T15:16:12+00:00",
       "sellingPrice": "50.00",
       "reportedTotalCost": "26.92",
       "unitSpread": "23.08",

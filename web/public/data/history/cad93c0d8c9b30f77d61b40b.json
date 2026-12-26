@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-25T16:04:05+00:00",
+    "capturedAt": "2026-12-26T15:15:04+00:00",
     "sellingPrice": "34.90",
     "reportedTotalCost": "20.76",
     "unitSpread": "14.14",
@@ -72,16 +72,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 4,
+    "observationCount": 5,
     "lossObservations": 0,
-    "profitObservations": 4,
+    "profitObservations": 5,
     "lowestPrice": "34.90",
     "highestPrice": "34.90",
     "lowestCost": "20.76",
     "highestCost": "20.76",
     "averageSpread": "14.14",
     "firstObservedAt": "2026-12-20T14:40:00+00:00",
-    "lastObservedAt": "2026-12-25T16:04:05+00:00"
+    "lastObservedAt": "2026-12-26T15:15:04+00:00"
   },
   "history": [
     {
@@ -227,6 +227,53 @@
     },
     {
       "capturedAt": "2026-12-25T16:04:05+00:00",
+      "sellingPrice": "34.90",
+      "reportedTotalCost": "20.76",
+      "unitSpread": "14.14",
+      "marginPct": 40.52,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "5.09"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "4.28"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.53"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.26"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.07"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "2.53"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/44GOU316Tm1IANtFqwKNYi/849ba6ec08fc8b388b9ed189da537178/W--84-CLAY_0018.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4RUGexIogRBrWMKgeHut3X/03f9324477e44878caa511c0b940a064/W--84-CLAY_0018_copy.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4XV3S1E4xYAEgPCcBIzon2/5316b450c52bb7f91966e1fb438b8e22/W--84-CLAY_0041.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4cuzjGWlWePW5noZ7FvjqB/3080300cc09e83dbf7563a0f6562b006/W--84-CLAY_0022.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T15:15:04+00:00",
       "sellingPrice": "34.90",
       "reportedTotalCost": "20.76",
       "unitSpread": "14.14",

@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-25T16:05:56+00:00",
+    "capturedAt": "2026-12-26T15:16:56+00:00",
     "sellingPrice": "1800.00",
     "reportedTotalCost": "700.51",
     "unitSpread": "1099.49",
@@ -70,16 +70,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 2,
+    "observationCount": 3,
     "lossObservations": 0,
-    "profitObservations": 2,
+    "profitObservations": 3,
     "lowestPrice": "1800.00",
     "highestPrice": "1800.00",
     "lowestCost": "700.51",
     "highestCost": "700.51",
     "averageSpread": "1099.49",
     "firstObservedAt": "2026-12-24T16:06:28+00:00",
-    "lastObservedAt": "2026-12-25T16:05:56+00:00"
+    "lastObservedAt": "2026-12-26T15:16:56+00:00"
   },
   "history": [
     {
@@ -130,6 +130,52 @@
     },
     {
       "capturedAt": "2026-12-25T16:05:56+00:00",
+      "sellingPrice": "1800.00",
+      "reportedTotalCost": "700.51",
+      "unitSpread": "1099.49",
+      "marginPct": 61.08,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "576.26"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "35.40"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.24"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "42.65"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "36.66"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/6zl592R5XjiaAfRqOalVbw/e9ea8b2f94531f4a2ec4291a8a07678f/RNG-256-WG-184_EDITED__1_.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1n6REHY4JEbsWRoKc4aqHC/cca7b13b1359ea1eb2973413dc35715d/RNG-256-WG-347_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6U5oKy9GjUjd7kMRzQNuOJ/3470a12935248241ce837d95166f7a88/RNG-256-WG-379_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T15:16:56+00:00",
       "sellingPrice": "1800.00",
       "reportedTotalCost": "700.51",
       "unitSpread": "1099.49",

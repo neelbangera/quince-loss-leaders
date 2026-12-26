@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-25T15:59:24+00:00",
+    "capturedAt": "2026-12-26T15:10:26+00:00",
     "sellingPrice": "24.90",
     "reportedTotalCost": "22.27",
     "unitSpread": "2.63",
@@ -70,16 +70,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 3,
+    "observationCount": 4,
     "lossObservations": 0,
-    "profitObservations": 3,
+    "profitObservations": 4,
     "lowestPrice": "24.90",
     "highestPrice": "24.90",
     "lowestCost": "22.27",
     "highestCost": "22.27",
     "averageSpread": "2.63",
     "firstObservedAt": "2026-12-23T16:03:01+00:00",
-    "lastObservedAt": "2026-12-25T15:59:24+00:00"
+    "lastObservedAt": "2026-12-26T15:10:26+00:00"
   },
   "history": [
     {
@@ -176,6 +176,52 @@
     },
     {
       "capturedAt": "2026-12-25T15:59:24+00:00",
+      "sellingPrice": "24.90",
+      "reportedTotalCost": "22.27",
+      "unitSpread": "2.63",
+      "marginPct": 10.56,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "3.76"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.86"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.32"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "7.95"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.74"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.64"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/1bMV3JdzP5vCLXThnIGZGo/3b97172db7bcf0889e840f36b047977e/U--402-Kid-Dark_181406.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1nrNW2WCWCILQUTQYZ8G1d/7752f3c2dfd8cd4d23d978849f572a40/DENIM_0006.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/7ds9mzPTXGkZGllnNocffX/52cdb36bda86117f48468b36236ec6f6/U-1037-DRW-078_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-26T15:10:26+00:00",
       "sellingPrice": "24.90",
       "reportedTotalCost": "22.27",
       "unitSpread": "2.63",

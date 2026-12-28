@@ -26,11 +26,11 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-11T01:49:21+00:00",
+    "capturedAt": "2026-12-28T19:20:36+00:00",
     "sellingPrice": "19.90",
-    "reportedTotalCost": "17.30",
-    "unitSpread": "2.60",
-    "marginPct": 13.07,
+    "reportedTotalCost": "17.52",
+    "unitSpread": "2.38",
+    "marginPct": 11.96,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
@@ -42,7 +42,7 @@
       {
         "label": "Crafting Cost",
         "type": "crafting_cost",
-        "amount": "1.72"
+        "amount": "1.91"
       },
       {
         "label": "Packaging",
@@ -62,7 +62,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "1.11"
+        "amount": "1.14"
       }
     ],
     "imageUrls": [
@@ -74,16 +74,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 41,
+    "observationCount": 42,
     "lossObservations": 0,
-    "profitObservations": 41,
+    "profitObservations": 42,
     "lowestPrice": "19.90",
     "highestPrice": "19.90",
     "lowestCost": "12.59",
-    "highestCost": "17.30",
-    "averageSpread": "4.53",
+    "highestCost": "17.52",
+    "averageSpread": "4.48",
     "firstObservedAt": "2026-09-11T12:56:09+00:00",
-    "lastObservedAt": "2026-12-11T01:49:21+00:00"
+    "lastObservedAt": "2026-12-28T19:20:36+00:00"
   },
   "history": [
     {
@@ -1824,6 +1824,54 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "1.11"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/5cIDHoDLn8euQlmvfMLBss/a0666937c2bdd1f64bf1c3cc3fa1a54e/U--834-PUPS-009_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/3NWaTJFvXyyqNKhSVFLMLP/14ff3daeca46a7afbeb601f90f3af233/U--834-Puppies-Hero.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/10svsoufESE39zzHsWq8s1/e6477ffbb2a9b00aecab19dd33f27068/U--834-Puppies.jpg?w=200&q=50&h=251&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2c66ZQWrkMHDCQdtzOTZr6/30400c6766135c2f2df9e67e9e4cf95f/U-891_Puppies_Details-074_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4OeusR2s9TyuqwCcjtD481/ecf230782b6ec775b61e07b960be1678/U--834-PUPS-011_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-28T19:20:36+00:00",
+      "sellingPrice": "19.90",
+      "reportedTotalCost": "17.52",
+      "unitSpread": "2.38",
+      "marginPct": 11.96,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "4.00"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.91"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.40"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "9.46"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.61"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.14"
         }
       ],
       "imageUrls": [

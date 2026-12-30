@@ -25,7 +25,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-29T16:35:29+00:00",
+    "capturedAt": "2026-12-30T16:29:22+00:00",
     "sellingPrice": "79.90",
     "reportedTotalCost": "60.00",
     "unitSpread": "19.90",
@@ -72,20 +72,67 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "79.90",
     "highestPrice": "79.90",
     "lowestCost": "60.00",
     "highestCost": "60.00",
     "averageSpread": "19.90",
     "firstObservedAt": "2026-12-29T16:35:29+00:00",
-    "lastObservedAt": "2026-12-29T16:35:29+00:00"
+    "lastObservedAt": "2026-12-30T16:29:22+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-29T16:35:29+00:00",
+      "sellingPrice": "79.90",
+      "reportedTotalCost": "60.00",
+      "unitSpread": "19.90",
+      "marginPct": 24.91,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "28.35"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "11.34"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.81"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "4.01"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "2.04"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "13.45"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/7t0kBO84yY9Rjulo2XC3Nh/61287a0088eed5af69c39246c2d32fac/U-DCP-58-OATM-20X20-0134_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/4fa4YE3LjcPAWPDukBgsuF/33808f6c4e0f9100b0e890bb8cccae81/U-DCP-58-COCO-20X20-0102_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/1QLPpbBArNf9y4HVucio8V/79bf9af2a028aa69f582e9b7c2c018b9/U-DCP-58-0203_EDITED.jpeg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/W0e1Jl8mdHMGCBjhoZBGZ/a4dbd5d1e1fd95108018a34245a34d62/U-DCP-58-COCO-20X20-0111_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2026-12-30T16:29:22+00:00",
       "sellingPrice": "79.90",
       "reportedTotalCost": "60.00",
       "unitSpread": "19.90",

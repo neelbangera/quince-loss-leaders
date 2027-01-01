@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-31T16:45:47+00:00",
+    "capturedAt": "2027-01-01T17:03:04+00:00",
     "sellingPrice": "19.90",
     "reportedTotalCost": "13.26",
     "unitSpread": "6.64",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "19.90",
     "highestPrice": "19.90",
     "lowestCost": "13.26",
     "highestCost": "13.26",
     "averageSpread": "6.64",
     "firstObservedAt": "2026-12-31T16:45:47+00:00",
-    "lastObservedAt": "2026-12-31T16:45:47+00:00"
+    "lastObservedAt": "2027-01-01T17:03:04+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-31T16:45:47+00:00",
+      "sellingPrice": "19.90",
+      "reportedTotalCost": "13.26",
+      "unitSpread": "6.64",
+      "marginPct": 33.37,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "4.80"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "0.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.00"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "6.60"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.58"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.28"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4Wq2VlvXA4C1zLWPGOeLOv/913aaa2c34b1dfeb04f0af791f03ff0b/U--983-WHT-066_CROPPED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/70GlxdxHeFBotY1A7ekwtn/9e0046bf1e42b88a1654f9183519ffc7/U--983-WHT-075_CROPPED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2027-01-01T17:03:04+00:00",
       "sellingPrice": "19.90",
       "reportedTotalCost": "13.26",
       "unitSpread": "6.64",

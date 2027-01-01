@@ -23,7 +23,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-31T16:40:11+00:00",
+    "capturedAt": "2027-01-01T16:57:29+00:00",
     "sellingPrice": "748.00",
     "reportedTotalCost": "404.53",
     "unitSpread": "343.47",
@@ -68,20 +68,65 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "748.00",
     "highestPrice": "748.00",
     "lowestCost": "404.53",
     "highestCost": "404.53",
     "averageSpread": "343.47",
     "firstObservedAt": "2026-12-31T16:40:11+00:00",
-    "lastObservedAt": "2026-12-31T16:40:11+00:00"
+    "lastObservedAt": "2027-01-01T16:57:29+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-31T16:40:11+00:00",
+      "sellingPrice": "748.00",
+      "reportedTotalCost": "404.53",
+      "unitSpread": "343.47",
+      "marginPct": 45.92,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "330.61"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "16.00"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "15.62"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "19.25"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "20.75"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/7LtP3TekrXJzbFDhxNY2fK/c05db4b3fefbb5a0f3f1e3d17d988866/W-EARR-235-141_EDITED_WG_1.5CT.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/1pUtQl3dyAvyLkkndcID7N/d26193e733f9237ff8eed0c8dc7e6ce6/W-EARR-235-158_EDITED_WG_1.5CT.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2027-01-01T16:57:29+00:00",
       "sellingPrice": "748.00",
       "reportedTotalCost": "404.53",
       "unitSpread": "343.47",

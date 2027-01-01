@@ -26,18 +26,18 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-10-30T15:17:32+00:00",
+    "capturedAt": "2027-01-01T16:44:46+00:00",
     "sellingPrice": "17.90",
-    "reportedTotalCost": "11.46",
-    "unitSpread": "6.44",
-    "marginPct": 35.98,
+    "reportedTotalCost": "15.98",
+    "unitSpread": "1.92",
+    "marginPct": 10.73,
     "parseStatus": "complete",
     "totalCostSource": "embedded_inferred",
     "costLines": [
       {
         "label": "Materials",
         "type": "materials",
-        "amount": "3.25"
+        "amount": "2.82"
       },
       {
         "label": "Crafting Cost",
@@ -52,7 +52,7 @@
       {
         "label": "Freight & Handling",
         "type": "freight_handling",
-        "amount": "3.32"
+        "amount": "9.00"
       },
       {
         "label": "Credit Card Fees",
@@ -62,7 +62,7 @@
       {
         "label": "Duties, Taxes, And Fees",
         "type": "duties_taxes_fees",
-        "amount": "2.14"
+        "amount": "1.41"
       }
     ],
     "imageUrls": [
@@ -74,16 +74,16 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "17.90",
     "highestPrice": "17.90",
     "lowestCost": "11.46",
-    "highestCost": "11.46",
-    "averageSpread": "6.44",
+    "highestCost": "15.98",
+    "averageSpread": "4.18",
     "firstObservedAt": "2026-10-30T15:17:32+00:00",
-    "lastObservedAt": "2026-10-30T15:17:32+00:00"
+    "lastObservedAt": "2027-01-01T16:44:46+00:00"
   },
   "history": [
     {
@@ -124,6 +124,54 @@
           "label": "Duties, Taxes, And Fees",
           "type": "duties_taxes_fees",
           "amount": "2.14"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/fLGJqh7DCAh5QaB7kdJ7D/ac0d81e5ff7ad364212f3efb00549699/U--611-BREABUD_TOP_40511_EDITED_1.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2M2MZnYdxo0YWroUJblrrJ/4e9108e5bc3ad4fdc8afea0744e1d7b4/U--611-Breakfast_Buddies-Hero.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2Aasy2Uuh6NNtLSOs9XDo8/f276013d89523eee41dd2dff0e87f765/U--611-Breakfast_Buddies-Detail.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/5ciNhhnb71Jgy1w99tIf06/e13bb52ce582bd269d295856fc23428a/U--611-BREABUD_TOP_40511_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/4DDXlJdueSf8s4vCM1LSZS/cea587de8ced5ce2f849bde0618af710/U--611-BREABUD_BOTTOM_40481_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2027-01-01T16:44:46+00:00",
+      "sellingPrice": "17.90",
+      "reportedTotalCost": "15.98",
+      "unitSpread": "1.92",
+      "marginPct": 10.73,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "2.82"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "1.80"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.40"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "9.00"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "0.55"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "1.41"
         }
       ],
       "imageUrls": [

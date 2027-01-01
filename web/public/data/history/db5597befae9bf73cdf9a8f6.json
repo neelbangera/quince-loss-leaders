@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-31T16:38:20+00:00",
+    "capturedAt": "2027-01-01T16:55:38+00:00",
     "sellingPrice": "164.00",
     "reportedTotalCost": "125.46",
     "unitSpread": "38.54",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "164.00",
     "highestPrice": "164.00",
     "lowestCost": "125.46",
     "highestCost": "125.46",
     "averageSpread": "38.54",
     "firstObservedAt": "2026-12-31T16:38:20+00:00",
-    "lastObservedAt": "2026-12-31T16:38:20+00:00"
+    "lastObservedAt": "2027-01-01T16:55:38+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-31T16:38:20+00:00",
+      "sellingPrice": "164.00",
+      "reportedTotalCost": "125.46",
+      "unitSpread": "38.54",
+      "marginPct": 23.5,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "73.52"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "11.45"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.03"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "19.73"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "3.73"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "17.00"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/4NMcff5j8PREVCFcN4UDFj/32fb4c26239e9fb531460750dff4ae3d/U-HAC-15-LIGGREG-50x70-0136_EDITED.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/2mhhpAu6LePmHksAS10Ahz/96b88604b488e127647f6219acbaf724/U-HAC-15-LIGGREG-50X70-0020_EDITED.jpeg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/3lgxkSvwzbwJYpQsKtyuz6/f8ba52fe51d07ca75bf82c4eff051efb/U-HAC-15-LIGGREG-50X70-0030_EDITED.jpeg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2027-01-01T16:55:38+00:00",
       "sellingPrice": "164.00",
       "reportedTotalCost": "125.46",
       "unitSpread": "38.54",

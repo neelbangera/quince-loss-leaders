@@ -24,7 +24,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-31T16:32:07+00:00",
+    "capturedAt": "2027-01-01T16:49:25+00:00",
     "sellingPrice": "698.00",
     "reportedTotalCost": "447.38",
     "unitSpread": "250.62",
@@ -70,20 +70,66 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "698.00",
     "highestPrice": "698.00",
     "lowestCost": "447.38",
     "highestCost": "447.38",
     "averageSpread": "250.62",
     "firstObservedAt": "2026-12-31T16:32:07+00:00",
-    "lastObservedAt": "2026-12-31T16:32:07+00:00"
+    "lastObservedAt": "2027-01-01T16:49:25+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-31T16:32:07+00:00",
+      "sellingPrice": "698.00",
+      "reportedTotalCost": "447.38",
+      "unitSpread": "250.62",
+      "marginPct": 35.91,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "371.67"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "16.67"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "2.30"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "15.95"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "17.54"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "23.25"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/BUPlEZxkgRRldhGHhPkcI/a23494a177da0f6426bce52b5ca9679d/W-EARR-143_1__wg___1_.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/5joM15Xs3ghr5UyVdhian4/893eb86850bc30ad22f1515b7234a9fa/W-EARR-143_2_wg__1_.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/1s24TqquF3J2TBZeph4tjx/4f24e3f37b218a2258efe33572755c3c/W-EARR-143_1_wg__1_.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2027-01-01T16:49:25+00:00",
       "sellingPrice": "698.00",
       "reportedTotalCost": "447.38",
       "unitSpread": "250.62",

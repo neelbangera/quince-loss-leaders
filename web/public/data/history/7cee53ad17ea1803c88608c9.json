@@ -26,7 +26,7 @@
     ]
   },
   "current": {
-    "capturedAt": "2026-12-31T16:48:03+00:00",
+    "capturedAt": "2027-01-01T17:05:21+00:00",
     "sellingPrice": "39.90",
     "reportedTotalCost": "23.12",
     "unitSpread": "16.78",
@@ -74,20 +74,68 @@
     ]
   },
   "analytics": {
-    "observationCount": 1,
+    "observationCount": 2,
     "lossObservations": 0,
-    "profitObservations": 1,
+    "profitObservations": 2,
     "lowestPrice": "39.90",
     "highestPrice": "39.90",
     "lowestCost": "23.12",
     "highestCost": "23.12",
     "averageSpread": "16.78",
     "firstObservedAt": "2026-12-31T16:48:03+00:00",
-    "lastObservedAt": "2026-12-31T16:48:03+00:00"
+    "lastObservedAt": "2027-01-01T17:05:21+00:00"
   },
   "history": [
     {
       "capturedAt": "2026-12-31T16:48:03+00:00",
+      "sellingPrice": "39.90",
+      "reportedTotalCost": "23.12",
+      "unitSpread": "16.78",
+      "marginPct": 42.06,
+      "parseStatus": "complete",
+      "totalCostSource": "embedded_inferred",
+      "costLines": [
+        {
+          "label": "Materials",
+          "type": "materials",
+          "amount": "8.57"
+        },
+        {
+          "label": "Crafting Cost",
+          "type": "crafting_cost",
+          "amount": "5.41"
+        },
+        {
+          "label": "Packaging",
+          "type": "packaging",
+          "amount": "0.26"
+        },
+        {
+          "label": "Freight & Handling",
+          "type": "freight_handling",
+          "amount": "3.81"
+        },
+        {
+          "label": "Credit Card Fees",
+          "type": "credit_card_fees",
+          "amount": "1.28"
+        },
+        {
+          "label": "Duties, Taxes, And Fees",
+          "type": "duties_taxes_fees",
+          "amount": "3.79"
+        }
+      ],
+      "imageUrls": [
+        "https://images.quince.com/ub4jzAjk1XxJDieRi1WZL/5ff2e9f46b3f6840518df5f902d1ae1c/W-PNT-2-OLV_0003.jpg?fm=webP&q=90&w=1600",
+        "https://images.quince.com/79V1rT5cuQ0C1MvlAIdCu2/d2498ee7824f8f078eaf1622eeabd0c9/W-PNT-2-OLV_0064.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2t51J8YJpJsaeBsNcou83Z/9582b80c1a9bdb7f8b060d43a3bde996/W-PNT-2-OLV_0053.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/6kCcsFxeX2IbnaqEVdISGF/7ee387ee1c680818734a7fa0026d4511/W-PNT-2-OLV_0018.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+        "https://images.quince.com/2ZjnVfy3pR7W3MfrjEhlLi/f7dff8257758e0f8fabb1a5d15dc965d/W-PNT-2-OLV_0042.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr"
+      ]
+    },
+    {
+      "capturedAt": "2027-01-01T17:05:21+00:00",
       "sellingPrice": "39.90",
       "reportedTotalCost": "23.12",
       "unitSpread": "16.78",
